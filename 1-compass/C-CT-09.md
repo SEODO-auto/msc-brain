@@ -25,7 +25,7 @@ Nội dung khác: thay đổi theo Brand làm việc/ truyền thông. Với chu
 
 Có thể cho AI đọc các file xưng hô lối hành văn, không 1 màu, chỉnh linh hoạt đề phù hợp với tuyến nội dung _ máy học đề nghị đấu nối với fanpage
 
-## Giọng văn tóm tắt (Compass 26/11)
+## Giọng văn tóm tắt
 
 Tên gọi đúng:
 - MSC Clinic = Phòng khám Đa khoa MSC. Website mscclinic.vn. Khám và điều trị: cơ xương khớp, phục hồi chức năng, nội khoa (gan, đái tháo đường), tầm soát sức khoẻ chuyên sâu, tiêm nội khớp.

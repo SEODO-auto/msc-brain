@@ -11,25 +11,25 @@ agent_doc: Mọi agent
 
 ## Bộ số chính thức
 
-| Số liệu | Giá trị | Cập nhật |
-|---|---|---|
-| GS.TS Thái Hồng Quang, Nội tiết – Đái tháo đường | hơn 40 năm. | 26/11/2026 |
-| PGS.TS.BSCKII Đỗ Tuấn Anh, Truyền nhiễm – Gan – Chuyển hoá | hơn 35 năm. | 26/11/2026 |
-| TS.BS.TTƯT Hữu Thị Chung, Nội Cơ xương khớp | 30 năm. | 26/11/2026 |
-| BSCKII Trần Trọng Thắng, Cơ xương khớp – Chấn thương chỉnh hình – PHCN, Giám đốc chuyên môn PKĐK MSC | hơn 30 năm. | 26/11/2026 |
-| BSCKII Lê Trí Hải, Hồi sức cấp cứu – Nội tổng hợp | 30 năm. | 26/11/2026 |
-| TS.BS Trần Nam Chung, Nội Cơ xương khớp | hơn 20 năm. | 26/11/2026 |
-| ThS.BS Nguyễn Trần Trung, Cơ xương khớp | chưa có số năm. | 26/11/2026 |
-| BSCKII Nguyễn Đức Hiếu, Nội Cơ xương khớp | chưa có số năm. | 26/11/2026 |
-| PGS.TS.BS Nguyễn Đặng Dũng, cố vấn bộ môn Miễn dịch | 35 năm nghiên cứu miễn dịch. | 26/11/2026 |
-| ThS Phạm Anh Thuỳ Dương, Viện phó | gần 20 năm nghiên cứu miễn dịch, sinh học phân tử. | 26/11/2026 |
-| PGS.TS.BS Nguyễn Thanh Bình, cố vấn chuyên môn; ThS Nguyễn Hải Nam, Viện trưởng | không có số năm. | 26/11/2026 |
-| Địa chỉ | 204 Nguyễn Tuân, Thanh Xuân, Hà Nội. | 26/11/2026 |
-| PRP-GF | PRP bổ sung hơn 30 yếu tố tăng trưởng nội sinh (theo danh mục MSC). | 26/11/2026 |
-| Liệu trình HA | Synolis 40/80 và Artox 2% 3 mũi/liệu trình, Synolis 80/160 1 mũi/liệu trình; nhắc lại 1 năm/lần. | 26/11/2026 |
-| Hotline | 0975 576 376 | 26/11/2026 |
-| Giờ mở cửa | 08:00–17:00, thứ Hai đến thứ Bảy | 26/11/2026 |
-| Số giấy phép hoạt động, năm thành lập | Chưa có: không nêu | Chờ MSC |
+| Số liệu | Giá trị | Nguồn chứng minh | Cập nhật |
+|---|---|---|---|
+| GS.TS Thái Hồng Quang, Nội tiết – Đái tháo đường | hơn 40 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| PGS.TS.BSCKII Đỗ Tuấn Anh, Truyền nhiễm – Gan – Chuyển hoá | hơn 35 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| TS.BS.TTƯT Hữu Thị Chung, Nội Cơ xương khớp | 30 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| BSCKII Trần Trọng Thắng, Cơ xương khớp – Chấn thương chỉnh hình – PHCN, Giám đốc chuyên môn PKĐK MSC | hơn 30 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| BSCKII Lê Trí Hải, Hồi sức cấp cứu – Nội tổng hợp | 30 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| TS.BS Trần Nam Chung, Nội Cơ xương khớp | hơn 20 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| ThS.BS Nguyễn Trần Trung, Cơ xương khớp | chưa có số năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| BSCKII Nguyễn Đức Hiếu, Nội Cơ xương khớp | chưa có số năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026 |
+| PGS.TS.BS Nguyễn Đặng Dũng, cố vấn bộ môn Miễn dịch | 35 năm nghiên cứu miễn dịch. | Trang chuyên gia mescells.com; MSC gửi 19–23/11 | 26/11/2026 |
+| ThS Phạm Anh Thuỳ Dương, Viện phó | gần 20 năm nghiên cứu miễn dịch, sinh học phân tử. | Trang chuyên gia mescells.com; MSC gửi 19–23/11 | 26/11/2026 |
+| PGS.TS.BS Nguyễn Thanh Bình, cố vấn chuyên môn; ThS Nguyễn Hải Nam, Viện trưởng | không có số năm. | Trang chuyên gia mescells.com; MSC gửi 19–23/11 | 26/11/2026 |
+| Địa chỉ | 204 Nguyễn Tuân, Thanh Xuân, Hà Nội. | mscclinic.vn › Liên hệ (đọc 26/11/2026) | 26/11/2026 |
+| PRP-GF | PRP bổ sung hơn 30 yếu tố tăng trưởng nội sinh (theo danh mục MSC). | Danh mục dịch vụ MSC gửi (kem/danh-muc-dich-vu.md) | 26/11/2026 |
+| Liệu trình HA | Synolis 40/80 và Artox 2% 3 mũi/liệu trình, Synolis 80/160 1 mũi/liệu trình; nhắc lại 1 năm/lần. | Danh mục dịch vụ MSC gửi (kem/danh-muc-dich-vu.md) | 26/11/2026 |
+| Hotline | 0975 576 376 | mscclinic.vn › Liên hệ (đọc 26/11/2026) | 26/11/2026 |
+| Giờ mở cửa | 08:00–17:00, thứ Hai đến thứ Bảy | mscclinic.vn › Liên hệ (đọc 26/11/2026) | 26/11/2026 |
+| Số giấy phép hoạt động, năm thành lập | Chưa có: không nêu | Chưa có | Chờ MSC |
 
 ## Ghi chú bộ số
 
