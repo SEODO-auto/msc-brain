@@ -4,8 +4,9 @@ ten: Mục tiêu quý từng team
 trang_thai: nhap
 duyet_boi: 
 ngay_duyet: 
-nguon: Compass trên msc.momd.vn, nạp 26/11/2026 từ file MSC gửi 19–23/11
-ngay_nap: 2026-11-26
+nguon: Compass trên msc.momd.vn, nạp 26/11/2026
+ngay_nap: 2026-11-27
+agent_doc: Agent nhận dòng của team mình
 ---
 
 ## Mục tiêu quý

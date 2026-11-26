@@ -1,8 +1,12 @@
-# Bác sĩ MSC Clinic
+# Hồ sơ bác sĩ MSC Clinic
 
-Nguồn: sheet «Kho tri thức_Ai Agent_Nextcom» MSC gửi 19–23/11/2026. Dữ liệu thật của MSC, dùng làm Knowledge.
+Nguồn: sheet «Kho tri thức_Ai Agent_Nextcom» (11U_U0X2vz8P…) tab «4.MSC_Bác sĩ, chuyên gia» (8 người MSC gửi, được nêu tên) và trang hồ sơ trên mscclinic.vn.
+
+# Bác sĩ được nêu tên (MSC gửi)
 
 ## Tiến sĩ, Bác sĩ Trần Nam Chung
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/tran-nam-chung/
+
 Chuyên khoa: Nội Cơ xương khớp
 
 Khám và điều trị
@@ -23,9 +27,10 @@ Quá trình công tác
 - Bác sĩ chuyên khoa Nội Cơ Xương Khớp, Bệnh viện E (2015 – 2019)
 - Phó Trưởng khoa, khoa Nội Cơ Xương Khớp, Bệnh viện E (2019 - 2025)
 - Trưởng khoa Cơ xương khớp Giảng dạy tại khoa Cơ xương khớp, Bệnh viện Đại học Y Dược cơ sở Linh Đàm, ĐHQGHN (4/2025 - Nay)
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/tran-nam-chung/
 
 ## Tiến sĩ, Bác sĩ, Thầy thuốc ưu tú Hữu Thị Chung
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/huu-thi-chung/
+
 Chuyên khoa: Nội Cơ xương khớp
 
 Khám và điều trị
@@ -45,9 +50,10 @@ Quá trình công tác
 - Bác sĩ khám và điều trị tại khoa Cơ Xương Khớp, Bệnh Viện E (2000-2016)
 - Phó Khoa Cơ Xương Khớp, Bệnh Viện E (2012-2016)
 - Trưởng Khoa Kiểm Tra Sức Khỏe và Khám Yêu Cầu Bệnh Viện E (2016-2019)
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/huu-thi-chung/
 
 ## Bác sĩ Chuyên khoa II Trần Trọng Thắng
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-chuyen-khoa-ii-tran-trong-thang/
+
 Chuyên khoa: Cơ Xương Khớp - Chấn thương chỉnh hình - Phục hồi chức năng
 
 Khám và điều trị
@@ -64,9 +70,10 @@ Quá trình công tác
 - Giám đốc chuyên môn Phòng khám đa khoa MSC (2021 - Nay)
 - Phó giám đốc và quản lý điều hành - Bệnh viện Phục hồi chức năng Hà Nội (2011 - 2021)
 - Bác sĩ - Bệnh viện Xanh Pôn (1995 - 2011)
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-chuyen-khoa-ii-tran-trong-thang/
 
 ## Thạc sĩ, Bác sĩ Nguyễn Trần Trung
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-chuyen-khoa-co-xuong-khop-msc-clinic-ths-bs-nguyen-tran-trung/
+
 Chuyên khoa: Cơ Xương Khớp
 
 Khám và điều trị
@@ -85,9 +92,10 @@ Quá trình công tác
 - Bác sĩ chuyên khoa Cơ Xương Khớp tại Phòng khám Đa khoa MSC (Nay)
 - Phó Trưởng Khoa Cơ Xương Khớp, Bệnh viện E (9/2019 - Nay)
 - Bác sĩ điều trị tại Khoa Cơ Xương Khớp, Bệnh viện E (12/2009 - 9/2019)
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-chuyen-khoa-co-xuong-khop-msc-clinic-ths-bs-nguyen-tran-trung/
 
 ## Bác sĩ chuyên khoa II Nguyễn Đức Hiếu
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/nguyen-duc-hieu/
+
 Chuyên khoa: Nội Cơ Xương Khớp
 
 Khám và điều trị
@@ -102,9 +110,10 @@ Quá trình công tác
 - Bác sĩ tại Bệnh viện Đại học Y Hà Nội (2020 - 2021)
 - Trưởng khoa Hồi sức cấp cứu tại Bệnh viện Thanh Oai (2016 - 2020)
 - Bác sĩ tại Bệnh viện Thanh Oai (2009 - 2020)
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/nguyen-duc-hieu/
 
 ## Giáo sư, Tiến sĩ Thái Hồng Quang
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/thai-hong-quang/
+
 Chuyên khoa: Nội tiết - Đái tháo đường
 
 Khám và điều trị
@@ -119,9 +128,10 @@ Hơn 40 năm kinh nghiệm điều trị các bệnh lý nội tiết, chuyển 
 Quá trình công tác
 - Nguyên Viện trưởng Bệnh viện 103 – Học viện Quân Y
 - Chủ nhiệm Bộ môn Nội – Học viện Quân Y
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/thai-hong-quang/
 
 ## Phó giáo sư, Tiến sĩ, Bác sĩ chuyên khoa II Đỗ Tuấn Anh
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/do-tuan-anh/
+
 Chuyên khoa: Nội khoa - Truyền nhiễm, gan, chuyển hóa
 
 Khám và điều trị
@@ -140,9 +150,10 @@ Quá trình công tác
 - Phó chủ nhiệm Bộ môn – Khoa Truyền nhiễm – Bệnh viện Quân Y 103 – Học viện Quân Y (2008 - 2013)
 - Chủ nhiệm khoa Truyền nhiễm – Bệnh viện Quân Y 103 – Học viện Quân Y (2013 - 2024)
 - Bác sĩ chuyên khoa Gan - Chuyển hóa - Truyền nhiễm – Phòng khám Đa khoa MSC (2024 - Nay)
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/do-tuan-anh/
 
 ## Bác sĩ Chuyên khoa II Lê Trí Hải
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-chuyen-khoa-ii-le-tri-hai/
+
 Chuyên khoa: Hồi sức cấp cứu – Nội tổng hợp
 
 Khám và điều trị
@@ -162,5 +173,34 @@ Quá trình công tác
 - Bác sĩ khoa Cấp cứu tại Bệnh viện Đa khoa Xanh Pôn (2015 - 2020)
 - Bác sĩ khoa Nội tổng hợp tại Bệnh viện Đa khoa Xanh Pôn (2005 - 2015)
 - Bác sĩ khoa Hồi sức cấp cứu tại Bệnh viện Đa khoa Xanh Pôn (1995 - 2005)
-URL: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-chuyen-khoa-ii-le-tri-hai/
 
+# Có trên website, chưa có trong danh sách MSC gửi
+
+Chờ MSC xác nhận có được nêu tên không. Agent không nêu tên khi chưa xác nhận.
+
+## Bác sĩ Chuyên khoa II Trần Khanh
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/tran-khanh/
+
+## Bác sĩ Chuyên khoa II Nguyễn Tường Vân
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/nguyen-tuong-van/
+
+## Bác sĩ Chuyên khoa II Tô Thị Thúy Hằng
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/to-thi-thuy-hang/
+
+## Bác sĩ Phan Thị Thanh Vân chuyên khoa Nội Phòng khám đa khoa MSC
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-phan-thi-thanh-van/
+
+## Thạc sĩ, Bác sĩ Nguyễn Thị Thoa
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/nguyen-thi-thoa/
+
+## PGS.TS.BS Nguyễn Mai Hồng
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/nguyen-mai-hong/
+
+## ThS BS Nguyễn Đình Hiến
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/bac-si-nguyen-dinh-hien-khoa-noi-msc-clinic/
+
+## Thạc sĩ, Bác sĩ Trịnh Thị Thu Hường
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/trinh-thi-thu-huong/
+
+## Bác sĩ Chuyên khoa I Ngô Thị Kim Liệu
+Trang: https://mscclinic.vn/doi-ngu-chuyen-gia/ngo-thi-kim-lieu/

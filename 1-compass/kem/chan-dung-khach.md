@@ -1,6 +1,8 @@
-# Chân dung khách hàng MSC Clinic
+# Chân dung khách hàng MSC Clinic và người xem Mescells
 
-Nguồn: sheet «Kho tri thức_Ai Agent_Nextcom» MSC gửi 19–23/11/2026. Độ tuổi là ước tính của MSC.
+Nguồn: sheet «Kho tri thức_Ai Agent_Nextcom» (11U_U0X2vz8P…), tab «9.MSC_Chân dung KH» và «9.Mescells_Chân dung người xem». Độ tuổi là ước tính của MSC, không phải số thống kê.
+
+# MSC Clinic
 
 ## Cơ xương khớp – Thoái hóa khớp gối
 - **Chân dung khách hàng theo dịch vụ chính**: Người đau gối khi đi lại, lên xuống cầu thang, đứng lên ngồi xuống; người đã được chẩn đoán thoái hóa khớp
@@ -202,3 +204,42 @@ Người tìm hiểu các biến thể hoặc chế phẩm liên quan PRP và mu
 - **Nỗi đau và rào cản tâm lý**: Quên lịch; không rõ khi nào cần quay lại; kỳ vọng khỏi hoàn toàn sau một lần điều trị
 - **Thắc mắc hay gặp / Ý định tìm kiếm**: Khi nào cần tái khám? Cần mang theo kết quả gì? Dấu hiệu nào cần liên hệ bác sĩ? Có cần làm lại xét nghiệm?
 - **Tiêu chí lựa chọn MSC Clinic**: Thông tin theo dõi rõ ràng; hướng dẫn sau khám; khả năng liên hệ và đặt lịch thuận tiện
+
+# Mescells (người xem, đối tác, không phải khách mua dịch vụ)
+
+## 1. Nhóm quản lý và chuyên viên tại bệnh viện, cơ sở y tế
+- **Độ tuổi**: 25–55
+- **Nghề nghiệp**: Ban lãnh đạo, trưởng/phó phòng, trưởng khoa, chuyên viên quản lý khoa học, kế hoạch tổng hợp, hợp tác chuyên môn và nghiên cứu
+- **Nhu cầu, thắc mắc**: Tìm hiểu chức năng, năng lực và lĩnh vực hoạt động của Mescells; các bệnh viện đã hợp tác; năng lực phối hợp đề án nghiên cứu tế bào; năng lực sản xuất, lưu trữ và cung ứng tế bào phục vụ nghiên cứu; hồ sơ năng lực, thông tin pháp lý và đầu mối liên hệ hợp tác.
+
+## 2. Nhóm quản lý và chuyên viên tại doanh nghiệp, tổ chức đối tác trong nước
+- **Độ tuổi**: 25–55
+- **Nghề nghiệp**: Lãnh đạo doanh nghiệp, quản lý cấp trung, chuyên viên phát triển đối tác B2B, R&D, đối ngoại tại doanh nghiệp công nghệ sinh học, y tế và tổ chức khoa học
+- **Nhu cầu, thắc mắc**: Tìm hiểu năng lực nghiên cứu, công nghệ tế bào và các lĩnh vực hợp tác của Mescells; khả năng phối hợp nghiên cứu, sản xuất, lưu trữ và cung ứng tế bào phục vụ đề án nghiên cứu; cơ hội chuyển giao công nghệ, điều kiện hợp tác và đầu mối liên hệ.
+
+## 3. Nhóm nhà khoa học và nhân sự nghiên cứu
+- **Độ tuổi**: 25–55
+- **Nghề nghiệp**: Bác sĩ nghiên cứu, tiến sĩ, thạc sĩ, giảng viên y khoa, nghiên cứu viên, chủ nhiệm và điều phối viên đề tài khoa học
+- **Nhu cầu, thắc mắc**: Tìm hiểu các lĩnh vực nghiên cứu của Mescells; thông tin về tế bào gốc trung mô, tế bào miễn dịch và công nghệ tế bào; các đề tài, công trình nghiên cứu và chương trình hợp tác đã được công bố; cơ hội phối hợp nghiên cứu và trao đổi chuyên môn.
+
+## 4. Nhóm bác sĩ và nhân viên y tế có nhu cầu đào tạo CME
+- **Độ tuổi**: 25–55
+- **Nghề nghiệp**: Bác sĩ, điều dưỡng, kỹ thuật viên xét nghiệm và nhân viên y tế thuộc đối tượng chương trình đào tạo
+- **Nhu cầu, thắc mắc**: Tìm hiểu chương trình CME về công nghệ tế bào gốc; nội dung, thời lượng, lịch học, điều kiện tham gia, học phí (nếu có), hồ sơ đăng ký, điều kiện hoàn thành và cấp chứng chỉ CME.
+
+## 5. Nhóm đơn vị quan tâm đến Ngân hàng Mô
+- **Độ tuổi**: 28–60
+- **Nghề nghiệp**: Quản lý chuyên môn, cán bộ ngân hàng mô, đại diện bệnh viện/cơ sở y tế và chuyên viên hợp tác
+- **Nhu cầu, thắc mắc**: Tìm hiểu phạm vi hoạt động của Ngân hàng Mô; các loại mô tiếp nhận, đặc biệt là mô mỡ và mô dây rốn; quy trình tiếp nhận, bảo quản, lưu trữ và vận chuyển; yêu cầu chuyên môn, tiêu chuẩn chất lượng và điều kiện phối hợp theo phạm vi hoạt động được phép.
+
+## 6. Nhóm người học và độc giả tìm hiểu khoa học
+- **Độ tuổi**: 18–35
+- **Nghề nghiệp**: Sinh viên y dược, học viên sau đại học, nghiên cứu viên trẻ và người quan tâm đến công nghệ tế bào
+- **Nhu cầu, thắc mắc**: Tìm hiểu kiến thức về tế bào gốc trung mô, tế bào miễn dịch và công nghệ tế bào; hoạt động nghiên cứu, hợp tác và đào tạo của Mescells; các công trình khoa học đã công bố; phân biệt vai trò của Mescells với các đơn vị thành viên như MSC Clinic.
+
+## 7. Nhóm đối tác nước ngoài
+- **Độ tuổi**: 28–60
+- **Nghề nghiệp**: Lãnh đạo, quản lý hợp tác quốc tế, chuyên viên phát triển đối tác, nhà khoa học, đại diện bệnh viện, viện nghiên cứu và doanh nghiệp công nghệ sinh học nước ngoài
+- **Nhu cầu, thắc mắc**: Tìm hiểu về Mescells, năng lực nghiên cứu và công nghệ tế bào; các chương trình hợp tác trong nước và quốc tế; năng lực hợp tác sản xuất, lưu trữ và cung ứng tế bào phục vụ đề án nghiên cứu; hồ sơ năng lực, thông tin pháp lý và đầu mối liên hệ. Cần triển khai nội dung website bằng tiếng Anh để hỗ trợ đối tác quốc tế tìm kiếm thông tin, đánh giá năng lực và kết nối hợp tác.
+
+Lưu ý: Độ tuổi là khoảng ước tính phục vụ phân tích marketing, không phải số liệu thống kê thực tế. Các nhóm đối tượng có thể giao thoa với nhau.

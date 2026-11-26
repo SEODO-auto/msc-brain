@@ -1,18 +1,31 @@
 ---
 ma: C-CT-09
-ten: Brand Kit, Brand Guideline
+ten: Brand Kit, giọng thương hiệu
 trang_thai: nhap
 duyet_boi: 
 ngay_duyet: 
-nguon: Compass trên msc.momd.vn, nạp 26/11/2026 từ file MSC gửi 19–23/11
-ngay_nap: 2026-11-26
+nguon: sheet «Thông tin MSC cần để setup» (15EYT4ugBQFY…) dòng 10, 12; Compass 26/11
+ngay_nap: 2026-11-27
+agent_doc: Mọi agent
 ---
 
 ## Bộ nhận diện
 
-Chưa có tệp. Chờ MSC gửi logo, màu, font, template. Xem [kem/brand-kit/](kem/brand-kit/README.md).
+- Logo, màu, font, template: MSC chưa gửi tệp. Logo đang dùng trên website: https://mscclinic.vn/wp-content/themes/msc/statichtml/home/header/assets/imgs/a.svg
+- Thư mục ảnh gốc: «MEDIA_3.2025» (Drive MSC). Thư mục video: «Media_ Lưu trữ Source BS». Nextcom chưa có đường dẫn, chờ MSC chia sẻ.
+- Xem [kem/brand-kit/](kem/brand-kit/README.md).
 
-## Giọng văn tóm tắt
+## Giọng thương hiệu (nguyên văn MSC, Quách Linh)
+
+Em xác minh lại thông tin để phân biệt/ hiểu đúng ý sẽ 
+Mescells|MSC - kênh Brand : Xưng tên Brand - khách hàng - hạn chế xưng hô dạng Hán Việt (bệnh nhân hay người bệnh) ; storytelling sẽ xưng theo giới tính, độ tuổi ( anh, chị, cô, bác, chú). Thay đổi theo bối cảnh 
+Fanpage cá nhân: Xưng Bác sĩ - anh / chị.  Tôi với một số trường hợp thể hiện quan điển cá nhân 
+Báo chí truyền thông: Brand 
+Nội dung khác: thay đổi theo Brand làm việc/ truyền thông. Với chuyên gia sẽ là Chức danh + tên 
+
+Có thể cho AI đọc các file xưng hô lối hành văn, không 1 màu, chỉnh linh hoạt đề phù hợp với tuyến nội dung _ máy học đề nghị đấu nối với fanpage
+
+## Giọng văn tóm tắt (Compass 26/11)
 
 Tên gọi đúng:
 - MSC Clinic = Phòng khám Đa khoa MSC. Website mscclinic.vn. Khám và điều trị: cơ xương khớp, phục hồi chức năng, nội khoa (gan, đái tháo đường), tầm soát sức khoẻ chuyên sâu, tiêm nội khớp.

@@ -5,7 +5,8 @@ trang_thai: nhap
 duyet_boi: 
 ngay_duyet: 
 nguon: Luồng 05 và sheet Agent & Workflow
-ngay_nap: 2026-11-26
+ngay_nap: 2026-11-27
+agent_doc: Mọi agent
 ---
 
 ## Người duyệt

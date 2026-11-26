@@ -4,41 +4,39 @@ ten: Dịch vụ và khung giá
 trang_thai: nhap
 duyet_boi: 
 ngay_duyet: 
-nguon: Compass trên msc.momd.vn, nạp 26/11/2026 từ file MSC gửi 19–23/11
-ngay_nap: 2026-11-26
+nguon: sheet «Kho tri thức_Ai Agent_Nextcom» (11U_U0X2vz8P…), tab 1, 2, 3; mscclinic.vn (đọc 27/11/2026)
+ngay_nap: 2026-11-27
+agent_doc: Agent nhận danh mục và khoảng giá; giá tiêm, thủ thuật chỉ báo khoảng
 ---
 
-## Dịch vụ và giá
+## Bốn nhóm dịch vụ (MSC gửi)
 
-Nguồn: «Bảng giá MSC Clinic» MSC gửi 19–23/11. Người gửi: Dương Thúy (MSC). Ai cập nhật giá, khi nào: MSC chưa ghi. Khuyến mãi đang chạy: chưa có.
-Giá tiêm, thủ thuật chỉ để nội bộ và báo khoảng giá; không đăng giá niêm yết (xem Luật không làm mục 5).
+- **I. Cơ xương khớp**: thoái hoá khớp, thoát vị đĩa đệm, thoái hoá cột sống, viêm gân, viêm khớp cùng chậu, hoại tử vô khuẩn chỏm xương đùi, chấn thương thể thao; phục hồi chức năng.
+- **II. Nội khoa**: bệnh lý gan; đái tháo đường.
+- **III. Tầm soát sức khoẻ chuyên sâu toàn diện**: khám tổng quát chuyên sâu, xét nghiệm, tầm soát ung thư, tầm soát gen, chẩn đoán hình ảnh và thăm dò chức năng, tư vấn và theo dõi.
+- **IV. Tiêm nội cơ xương khớp**: HA, Collagen, PRP, PRP-GF, tiêm chống viêm, nong khớp vai, phá dính khớp.
 
-1. Khám và tầm soát cơ xương khớp
-- Khám chuyên sâu Cơ xương khớp: 500.000đ/buổi
-- Siêu âm 1 khớp: 250.000đ/vị trí · Siêu âm phần mềm: 200.000đ/vị trí
-- Siêu âm đàn hồi mô khớp, dây chằng + siêu âm khớp: 400.000đ/combo vị trí
-- X-quang đầu, cổ, ngực, bụng, chi trên, chi dưới: 250.000–350.000đ/vị trí · X-quang vùng chậu: 300.000đ
+Chi tiết từng hạng mục: [kem/danh-muc-dich-vu.md](kem/danh-muc-dich-vu.md). Mô tả công dụng, quy trình, đối tượng, chống chỉ định: [kem/mo-ta-dich-vu.md](kem/mo-ta-dich-vu.md).
 
-2. Khám Nội tổng quát
-- Khám, tư vấn Nội tổng quát: 500.000đ/buổi · Khám bệnh lý gan mật: 500.000đ/buổi
-- Siêu âm đàn hồi mô gan: 300.000đ · Siêu âm ổ bụng: 300.000đ
+## Trang dịch vụ trên website
 
-3. Phục hồi chức năng toàn diện (công nghệ cao)
-- 1 vị trí: 600.000đ/buổi · Nhiều vị trí: 1.200.000đ/buổi
-- Combo 10 buổi: 5.000.000đ · Combo 25 buổi: 10.000.000đ
-- Phục hồi chức năng (thủ thuật): 500.000đ/buổi
+Thoái hoá khớp · Thoát vị đĩa đệm · Thoái hoá cột sống · Viêm gân · Viêm khớp cùng chậu · Hoại tử vô khuẩn chỏm xương đùi · Chấn thương thể thao · Hồi phục sau phẫu thuật cơ xương khớp · Phục hồi chức năng Rehab-MSC Therapy · Khám sức khoẻ tổng quát. Bản chữ: `3-knowledge/tai-lieu/website-mscclinic/`.
 
-4. Tiêm nội khớp, thủ thuật (KHÔNG công khai giá niêm yết)
-- Tiêm kháng viêm: 1.000.000đ/lần · Hút dịch khớp: 1.000.000đ/lần · Tiêm nong khớp vai: 2.000.000đ/lần
-- PRP: AC Kit 4.000.000đ · Tropocells 7.000.000đ · Regen 10.000.000đ · Kit SPB 10.000.000đ (chưa gồm GF) — mỗi kit
-- HA: Artox 2% 3.500.000đ/mũi (3 mũi/liệu trình) · Synolis 40/80 4.800.000đ/mũi (3 mũi/liệu trình) · Synolis 80/160 7.000.000đ/mũi (1 mũi/liệu trình); 1 năm/lần
-- Collagen: 1.500.000đ/mũi
-- Khoảng giá được nói ra ngoài: PRP từ 4 đến 10 triệu đồng/kit tuỳ loại kit; HA từ 3,5 đến 7 triệu đồng/mũi tuỳ loại.
+## Khung giá (chỉ quản lý xem bản đầy đủ)
 
-Dịch vụ có trong danh mục nhưng CHƯA có giá: tiêm PRP-GF, phá dính khớp, tầm soát ung thư, tầm soát gen, xét nghiệm, điện tâm đồ, quản lý đái tháo đường và bệnh gan dài hạn. Khách hỏi giá các mục này: chuyển người tư vấn.
-Chưa triển khai: MRI (đang xin phép).
-Mescells: không bán dịch vụ, không có bảng giá.
+- Khám chuyên sâu cơ xương khớp: 500.000đ/buổi · Khám nội tổng quát: 500.000đ/buổi · Khám bệnh lý gan mật: 500.000đ/buổi.
+- Siêu âm 1 khớp 250.000đ/vị trí · Siêu âm đàn hồi mô gan 300.000đ · X-quang 250.000–350.000đ/vị trí.
+- Phục hồi chức năng công nghệ cao: 600.000đ/buổi một vị trí, 1.200.000đ nhiều vị trí; combo 10 buổi 5.000.000đ, 25 buổi 10.000.000đ.
+- Tiêm, thủ thuật (PRP, HA, Collagen…): **không công khai giá**. Bản đầy đủ ở [kem/bang-gia.md](kem/bang-gia.md).
 
-## Mô tả dịch vụ
+## Luật giá (nguyên văn MSC)
 
-- [kem/mo-ta-dich-vu.md](kem/mo-ta-dich-vu.md)
+Lưu ý: 
+- Với các phương pháp tiêm nội/ thực hiện thủ thuật, do không muốn công khai giá bán niêm yết, để tránh vấn đề cạnh tranh về giá, so sánh với đối thủ trên thị trường nên nếu trong các bài có ý nhắc đến giá cũng sẽ chỉ viết khoảng từ bao nhiêu đến bao nhiêu, giá tuỳ thuộc vào loại kit PRP mà khách hàng chọn lựa sử dụng. 
+- MSC không hướng đến việc public giá cả trên social. Nếu khách hàng cần tư vấn thì nhân viên chatpage/ trợ lý bác sĩ sẽ báo khoảng giá, và mời khách hàng đến phòng khám thăm khám để nhận kết quả chi phí thăm khám dựa trên chỉ định thực tế của bác sĩ dành cho khách hàng và lựa chọn của khách hàng.
+
+## Chờ MSC xác nhận
+
+- Website có trang «Chuyên khoa Da liễu – Thẩm mỹ» (https://mscclinic.vn/da-lieu-tham-my/), nhưng danh mục MSC gửi không có nhóm này: có còn bán không, agent có được viết không.
+- MRI: chỉ đưa vào danh mục khi có giấy phép (ghi chú nội bộ của MSC).
+- Ai cập nhật giá, khi nào; khuyến mãi đang chạy.

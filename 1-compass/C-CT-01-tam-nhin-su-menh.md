@@ -4,18 +4,29 @@ ten: Tầm nhìn, sứ mệnh
 trang_thai: nhap
 duyet_boi: 
 ngay_duyet: 
-nguon: Chưa có
-ngay_nap: 2026-11-26
+nguon: mscclinic.vn (đọc 27/11/2026) › Về chúng tôi
+ngay_nap: 2026-11-27
+agent_doc: Mọi agent
 ---
 
 ## Tầm nhìn
 
-Chưa có nội dung. Chờ Ban giám đốc MSC điền. Agent bỏ qua mục này tới khi có bản duyệt.
+Xây dựng hệ thống phòng khám đa khoa cao cấp tại Việt Nam về phục hồi, tái tạo và chăm sóc sức khoẻ toàn diện. Hợp tác với nhiều bác sĩ chuyên môn để mang lại liệu pháp điều trị trúng đích, hiệu quả và bền vững.
 
 ## Sứ mệnh
 
-Chưa có nội dung. Chờ Ban giám đốc MSC điền. Agent bỏ qua mục này tới khi có bản duyệt.
+Mang lại những phương pháp điều trị tân tiến, cung cấp dịch vụ y tế hiện đại, kế thừa và phát triển tinh hoa trong công nghệ y học thế giới.
+
+## Định vị
+
+- MSC International Clinic (MSC Clinic) là đơn vị thành viên trực thuộc Hệ thống Y tế Y học tái tạo và Trị liệu tế bào Mescells.
+- Đơn vị y tế cao cấp theo tiêu chuẩn Nhật Bản, chuyên ứng dụng y học tái tạo trong điều trị Cơ Xương Khớp và Nội khoa.
+- Khám sức khoẻ tổng quát theo mô hình Ningen Dock của Nhật Bản.
+
+## Lưu ý cho agent
+
+Website viết nguyên văn «hàng đầu tại Việt Nam», «hiệu quả tận gốc», «phòng khám 5 sao», «đi đầu». Các chữ này phạm C-CT-07 (tự xếp hạng, cam kết kết quả): agent dùng ý ở trên, không chép các chữ đó.
 
 ## Trang nguồn
 
-mscclinic.vn › Giới thiệu
+https://mscclinic.vn/ve-chung-toi/ · https://mscclinic.vn/lien-he/

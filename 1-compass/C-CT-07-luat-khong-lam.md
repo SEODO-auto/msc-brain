@@ -4,8 +4,9 @@ ten: Luật không làm
 trang_thai: nhap
 duyet_boi: 
 ngay_duyet: 
-nguon: Compass trên msc.momd.vn, nạp 26/11/2026 từ file MSC gửi 19–23/11
-ngay_nap: 2026-11-26
+nguon: sheet «Thông tin MSC cần để setup» (15EYT4ugBQFY…) dòng 11–12; Compass 26/11; mscclinic.vn (đọc 27/11/2026)
+ngay_nap: 2026-11-27
+agent_doc: Mọi agent
 ---
 
 ## Luật không làm
@@ -34,6 +35,22 @@ ngay_nap: 2026-11-26
 8. Nội dung y khoa chưa có trong Knowledge (mô tả dịch vụ, chống chỉ định, thời gian hồi phục): không tự viết, ghi «[cần bác sĩ MSC xác nhận: …]». Bài về bệnh phải có bác sĩ rà trước khi đăng.
 9. Không đóng vai khách, không viết review giả, không seeding giả làm bệnh nhân. Trả lời review, bình luận không xác nhận người viết là bệnh nhân MSC, không nhắc bệnh, dịch vụ đã làm.
 
-## Tài liệu luật gốc trên GitHub
+## Quy định dùng ảnh (nguyên văn MSC)
 
-msc-seo-skills/tieu-chuan/y-te.md
+1. Thư mục ảnh: MEDIA_3.2025
+2. Thư mục video: Media_ Lưu trữ Source BS
+3. Quy định dùng ảnh Khách hàng: Phân cấp ( Vip _ bình thường : không sử dụng ảnh khách VIP) ; sử dụng ảnh với tone màu chung ( design sửa), Không sử dụng hình ảnh tiêm truyền, khám, lộ da thịt (các vùng nhạy cảm, vùng cấm, lộ trên 30% cơ thể) 
+Hình ảnh có độ phân giải tốt, không bị cut cơ thể, không chưa các yếu tố tôn giáo - chủng tộc, banner biển hiệu, cổ động.
+
+## Câu trên website agent KHÔNG được chép
+
+Website mscclinic.vn đang có các câu dưới đây. Agent không chép, không viết lại theo ý tương tự:
+
+- «hàng đầu», «đầu ngành», «đi đầu», «phòng khám 5 sao», «Điều trị tận gốc», «Kết quả bền vững», «hiệu quả tận gốc».
+- Lời khách trên trang chủ có kết quả điều trị: «khỏi hẳn», «ổn trên 90%», «hết đau», «có mạch máu mới nuôi dưỡng», «thấy hiệu quả rõ rệt sau mũi đầu».
+- Lời khách nêu tên, tuổi, nghề của khách.
+
+## Chờ MSC
+
+- Tài liệu «Note» điều không được nói (Google Doc 19qQiBvdcaCN…): MSC chưa mở quyền xem cho Nextcom, chưa đọc được.
+- MSC ghi trạng thái mục này «Đang chuẩn bị».
