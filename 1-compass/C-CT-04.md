@@ -11,11 +11,11 @@ agent_doc: Agent nhận dòng của team mình
 
 ## Mục tiêu quý
 
-| Team | Đo bằng (Số liệu công ty) | Hạn |
-|---|---|---|
-| Team SEO | Số bài SEO đăng / tháng; lượt nhấp tự nhiên GSC — chưa chốt số | Chưa chốt |
-| Team Social / Fanpage | Số tin nhắn mới — chưa chốt số | Chưa chốt |
-| Team Telesale / CSKH | Tỉ lệ tin nhắn thành lịch hẹn — chưa chốt số | Chưa chốt |
+| Team | Mục tiêu quý | Đo bằng (Số liệu công ty) | Hạn |
+|---|---|---|---|
+| Team SEO | Chưa chốt | Số bài SEO đăng / tháng; lượt nhấp tự nhiên GSC | Chưa chốt |
+| Team Social / Fanpage | Chưa chốt | Số tin nhắn mới | Chưa chốt |
+| Team Telesale / CSKH | Chưa chốt | Tỉ lệ tin nhắn thành lịch hẹn | Chưa chốt |
 
 ## Ghi chú
 

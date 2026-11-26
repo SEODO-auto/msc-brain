@@ -70,5 +70,6 @@ Website mscclinic.vn đang có các câu dưới đây. Agent không chép, khô
 
 ## Tài liệu luật gốc trên GitHub
 
-- [3-knowledge/skill-seo/tieu-chuan/y-te.md](../3-knowledge/skill-seo/tieu-chuan/y-te.md)
-- [3-knowledge/goi-nganh/y-te/dieu-cam-nganh.md](../3-knowledge/goi-nganh/y-te/dieu-cam-nganh.md)
+- SEODO-auto/msc-brain/3-knowledge/skill-seo/tieu-chuan/y-te.md @ fc099cb
+- SEODO-auto/msc-brain/3-knowledge/goi-nganh/y-te/dieu-cam-nganh.md @ fc099cb
+

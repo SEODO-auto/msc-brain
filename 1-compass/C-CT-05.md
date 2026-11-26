@@ -81,3 +81,8 @@ MESCELLS (không bán dịch vụ, nội dung chỉ để giới thiệu và k�
 ## Chân dung đầy đủ
 
 - [kem/chan-dung-khach.md](kem/chan-dung-khach.md): 25 chân dung MSC Clinic, 7 nhóm Mescells.
+
+## Tệp gốc trên GitHub
+
+- SEODO-auto/msc-brain/1-compass/kem/chan-dung-khach.md @ fc099cb
+

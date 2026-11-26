@@ -61,3 +61,10 @@ Lưu ý:
 - Website có trang «Chuyên khoa Da liễu – Thẩm mỹ» (https://mscclinic.vn/da-lieu-tham-my/), nhưng danh mục MSC gửi không có nhóm này: có còn bán không, agent có được viết không.
 - MRI: chỉ đưa vào danh mục khi có giấy phép (ghi chú nội bộ của MSC).
 - Ai cập nhật giá, khi nào; khuyến mãi đang chạy.
+
+## Tệp gốc trên GitHub
+
+- SEODO-auto/msc-brain/1-compass/kem/mo-ta-dich-vu.md @ fc099cb
+- SEODO-auto/msc-brain/1-compass/kem/danh-muc-dich-vu.md @ fc099cb
+- SEODO-auto/msc-brain/1-compass/kem/bang-gia.md @ fc099cb
+

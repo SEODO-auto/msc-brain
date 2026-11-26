@@ -50,3 +50,8 @@ Giọng viết:
 Từ nên dùng: thăm khám, đánh giá, theo chỉ định của bác sĩ, phù hợp với từng trường hợp, hỗ trợ cải thiện.
 Từ không dùng: xem Luật không làm mục 2–3.
 Bài mẫu chuẩn giọng: MSC chưa gửi 5–10 bài mẫu; tạm dùng kịch bản telesale (sheet «8. Câu hỏi») và tin nhắn Pancake của PGS Châu, BS Hữu Chung (MSC giữ, chưa nạp vào kho tài liệu dự án).
+
+## Kho gốc trên GitHub
+
+- SEODO-auto/msc-brain/1-compass/kem/brand-kit/README.md @ fc099cb
+

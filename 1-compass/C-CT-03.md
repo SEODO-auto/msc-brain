@@ -14,3 +14,8 @@ agent_doc: Mọi agent
 CHƯA CHỐT. Ban giám đốc MSC điền con số và mục tiêu.
 Nextcom đề xuất: số lịch khám mới đặt từ kênh online (website, fanpage, Zalo, Google Maps) mỗi tháng của MSC Clinic.
 Agent: chưa có số ở đây thì không tự đặt mục tiêu, ghi «chưa có North Star ở Compass».
+
+## Nguồn đo
+
+Chưa chốt. Khi Ban giám đốc chốt con số thì ghi nguồn đo (ví dụ: sổ lịch hẹn của phòng khám, Search Console, Google Business Profile).
+
