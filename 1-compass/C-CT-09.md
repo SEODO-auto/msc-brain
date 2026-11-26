@@ -1,41 +1,29 @@
 ---
 ma: C-CT-09
-ten: Brand Kit, Brand Guideline
+ten: Brand Kit, giọng thương hiệu
 trang_thai: da-duyet
-duyet_boi: Ban giám đốc
+duyet_boi: CEO (duyệt thẳng trên GitHub)
 ngay_duyet: 2026-11-26
-nguon: Chuyển từ bản cũ
+nguon: sheet «Thông tin MSC cần để setup» (15EYT4ugBQFY…) dòng 10, 12; Compass 26/11
+ngay_nap: 2026-11-26
+agent_doc: Mọi agent
 ---
 
 ## Bộ nhận diện
 
-### Brand Kit đầy đủ
+- Logo, màu, font, template: MSC chưa gửi tệp. Logo đang dùng trên website: https://mscclinic.vn/wp-content/themes/msc/statichtml/home/header/assets/imgs/a.svg
+- Thư mục ảnh gốc: «MEDIA_3.2025» (Drive MSC). Thư mục video: «Media_ Lưu trữ Source BS». Nextcom chưa có đường dẫn, chờ MSC chia sẻ.
+- Xem [kem/brand-kit/](kem/brand-kit/README.md).
 
-_(chưa có tệp)_
+## Giọng thương hiệu (nguyên văn MSC, Quách Linh)
 
-### Logo
+Em xác minh lại thông tin để phân biệt/ hiểu đúng ý sẽ 
+Mescells|MSC - kênh Brand : Xưng tên Brand - khách hàng - hạn chế xưng hô dạng Hán Việt (bệnh nhân hay người bệnh) ; storytelling sẽ xưng theo giới tính, độ tuổi ( anh, chị, cô, bác, chú). Thay đổi theo bối cảnh 
+Fanpage cá nhân: Xưng Bác sĩ - anh / chị.  Tôi với một số trường hợp thể hiện quan điển cá nhân 
+Báo chí truyền thông: Brand 
+Nội dung khác: thay đổi theo Brand làm việc/ truyền thông. Với chuyên gia sẽ là Chức danh + tên 
 
-_(chưa có tệp)_
-
-### Màu, font
-
-_(chưa có tệp)_
-
-### Template ảnh social
-
-_(chưa có tệp)_
-
-### Template ảnh website, banner
-
-_(chưa có tệp)_
-
-### Template slide, proposal
-
-_(chưa có tệp)_
-
-## Kho gốc trên GitHub
-
-_(trống)_
+Có thể cho AI đọc các file xưng hô lối hành văn, không 1 màu, chỉnh linh hoạt đề phù hợp với tuyến nội dung _ máy học đề nghị đấu nối với fanpage
 
 ## Giọng văn tóm tắt
 
@@ -62,3 +50,8 @@ Giọng viết:
 Từ nên dùng: thăm khám, đánh giá, theo chỉ định của bác sĩ, phù hợp với từng trường hợp, hỗ trợ cải thiện.
 Từ không dùng: xem Luật không làm mục 2–3.
 Bài mẫu chuẩn giọng: MSC chưa gửi 5–10 bài mẫu; tạm dùng kịch bản telesale (sheet «8. Câu hỏi») và tin nhắn Pancake của PGS Châu, BS Hữu Chung (MSC giữ, chưa nạp vào kho tài liệu dự án).
+
+## Kho gốc trên GitHub
+
+SEODO-auto/msc-brain/1-compass/kem/brand-kit/README.md @ fc099cb
+
