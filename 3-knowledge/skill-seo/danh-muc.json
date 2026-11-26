@@ -1,452 +1,1187 @@
 {
- "khuon": "msc-danh-muc/1",
- "cap_nhat": "2026-11-26",
+ "khuon": "seodo-danh-muc/1",
+ "kho": "SEODO-auto/msc-seo-skills",
+ "nhanh": "main",
+ "dua_tren_commit": "0707e34c29fd0fc0971e8f9e4e55cb97b7733c43",
+ "tao_luc": "2026-11-26T15:21:32+00:00",
  "agent": [
   {
-   "agent": "chien-luoc-seo",
+   "id": "chien-luoc-content",
+   "nhom": "seo",
+   "mo_ta": "Agent «Chiến lược SEO» của MSC Clinic",
+   "duong_dan": "agents/chien-luoc-seo/",
    "skill": [
-    {
-     "ten": "bo-lsi",
-     "tep": [
-      "agents/chien-luoc-seo/bo-lsi/SKILL.md"
-     ],
-     "mo_ta": "Lên bộ 40–80 LSI (từ, ý và thực thể con liên quan) cho từng bài, mỗi URL đích trong bảng phân nhóm từ khoá, có giao số lần xuất hiện tối thiểu cho từng LSI; bộ lệch khoảng 40–80 thì ghi Cảnh báo và Tư vấn. Dùng khi dựng chiến lược lần đầu, sau khi có bảng phân nhóm từ khoá, và trong luồng 05 khi bài"
-    },
-    {
-     "ten": "cau-truc-silo",
-     "tep": [
-      "agents/chien-luoc-seo/cau-truc-silo/SKILL.md"
-     ],
-     "mo_ta": "Dựng cấu trúc Silo / Topic Cluster phân tầng Level 0→3 và cấu trúc menu bám đúng silo đó cho website MSC, kèm sơ đồ mindmap và danh sách trang cần chỉnh, cần bổ sung. Dùng khi dựng chiến lược SEO lần đầu, sau khi Leader SEO chốt định hướng, trước khi phân nhóm từ khoá và lập Keyword Map; dùng lại kh"
-    },
-    {
-     "ten": "chien-luoc-hub-spoke",
-     "tep": [
-      "agents/chien-luoc-seo/chien-luoc-hub-spoke/SKILL.md"
-     ],
-     "mo_ta": "Dựng Chiến lược Content của website MSC theo cấu trúc hub–spoke, khớp Keyword Map, kèm bảng phân bổ content theo giai đoạn và bộ kỹ thuật viết áp dụng. Dùng khi dựng chiến lược lần đầu, sau khi có Keyword Map; dùng lại khi Compass đổi mục tiêu quý của Team SEO."
-    },
-    {
-     "ten": "content-calendar",
-     "tep": [
-      "agents/chien-luoc-seo/content-calendar/SKILL.md"
-     ],
-     "mo_ta": "Lập Content Calendar 6 tháng cho website MSC, mỗi bài có từ khoá chính, URL, giai đoạn, tháng và tuần đăng; số bài mỗi tháng lấy theo Compass › Mục tiêu quý của Team SEO và năng lực Team SEO do Quản lý Marketing chốt. Dùng khi dựng chiến lược lần đầu, sau khi có cấu trúc hub–spoke, và khi Compass đổ"
-    },
-    {
-     "ten": "ke-hoach-internal-link",
-     "tep": [
-      "agents/chien-luoc-seo/ke-hoach-internal-link/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch internal link chi tiết theo từng tầng cấu trúc silo cho website MSC, kèm bảng link URL nguồn → URL đích, bảng anchor và bảng chấm 4 tiêu chuẩn vàng (Relevance, Traffic, Clickable, Backlink Support), nộp tệp .xlsx. Dùng khi dựng chiến lược lần đầu, sau khi có cấu trúc silo; kế hoạch này "
-    },
-    {
-     "ten": "keyword-map",
-     "tep": [
-      "agents/chien-luoc-seo/keyword-map/SKILL.md"
-     ],
-     "mo_ta": "Lập Keyword Map của website MSC, mỗi dòng một URL đích và một từ khoá chính, bám cấu trúc silo, không từ khoá nào bị hai URL cùng nhận, kèm sơ đồ mindmap PNG · SVG · .mm · PDF. Dùng khi dựng chiến lược lần đầu, sau khi có cấu trúc silo và bảng phân nhóm từ khoá; dùng ở đầu luồng 05 để chọn từ khoá v"
-    },
-    {
-     "ten": "master-plan",
-     "tep": [
-      "agents/chien-luoc-seo/master-plan/SKILL.md"
-     ],
-     "mo_ta": "Lập Plan SEO tổng thể cho website MSC, gồm tab «Tổng quan», tab «Mục tiêu & Nguồn lực» và Master Plan 6 tháng có đường cong kỳ vọng theo từng tháng, tổng bằng mục tiêu ở Compass › Mục tiêu quý từng team. Dùng khi dựng chiến lược lần đầu, sau khi đã có chiến lược content, Content Calendar và chiến lư"
-    },
-    {
-     "ten": "phan-nhom-tu-khoa",
-     "tep": [
-      "agents/chien-luoc-seo/phan-nhom-tu-khoa/SKILL.md"
-     ],
-     "mo_ta": "Gom danh sách từ khoá của website MSC thành các nhóm (cluster) theo search intent, chỉ rõ dạng trang, từ khoá chính và phụ của từng nhóm, gán mỗi nhóm đúng một URL đích trong silo. Dùng khi dựng chiến lược SEO lần đầu, sau khi có định hướng Leader SEO đã chốt và cấu trúc silo, trước khi lên bộ LSI v"
-    }
+    "bo-lsi",
+    "cau-truc-silo",
+    "chien-luoc-hub-spoke",
+    "content-calendar",
+    "ke-hoach-internal-link",
+    "keyword-map",
+    "master-plan",
+    "phan-nhom-tu-khoa"
    ]
   },
   {
-   "agent": "chuyen-doi",
+   "id": "do-luong",
+   "nhom": "seo",
+   "mo_ta": "Agent «Chuyển đổi» của MSC Clinic",
+   "duong_dan": "agents/chuyen-doi/",
    "skill": [
-    {
-     "ten": "keo-so-kpi",
-     "tep": [
-      "agents/chuyen-doi/keo-so-kpi/SKILL.md"
-     ],
-     "mo_ta": "Cập nhật bảng KPI SEO của website MSC trong Nexus (ranking, organic traffic, chuyển đổi đặt lịch, để lại số điện thoại, gọi, nhắn Zalo) bằng số kéo thẳng từ GSC, GA4, công cụ theo dõi thứ hạng và Nexus, so với baseline, đường cong kỳ vọng của Master Plan và mục tiêu quý ở Compass. Dùng mỗi tuần, đầu"
-    },
-    {
-     "ten": "kiem-ga4-chuyen-doi",
-     "tep": [
-      "agents/chuyen-doi/kiem-ga4-chuyen-doi/SKILL.md"
-     ],
-     "mo_ta": "Kiểm GA4 và sự kiện chính (key event) đo chuyển đổi của website MSC - đặt lịch, để lại số điện thoại, bấm gọi hotline, nhắn Zalo - mỗi hành động có sự kiện chính riêng, đã bắn thử và nhận được dữ liệu; soạn sẵn cấu hình còn thiếu để người làm sau khi Leader SEO duyệt. Dùng khi dựng đo lường lần đầu "
-    },
-    {
-     "ten": "kiem-gsc-bing",
-     "tep": [
-      "agents/chuyen-doi/kiem-gsc-bing/SKILL.md"
-     ],
-     "mo_ta": "Kiểm Google Search Console và Bing Webmaster của website MSC - đã xác minh sở hữu, đã gửi sitemap, không có lỗi coverage nghiêm trọng trong báo cáo Page indexing, số GSC đã về Nexus. Dùng khi dựng đo lường lần đầu và trong các đợt sàng lọc kỹ thuật hằng tháng."
-    },
-    {
-     "ten": "kiem-gtm",
-     "tep": [
-      "agents/chuyen-doi/kiem-gtm/SKILL.md"
-     ],
-     "mo_ta": "Kiểm việc cài Google Tag Manager trên website MSC - container đã chạy trên mọi trang, tag chạy thật khi xem bằng Preview, không trùng mã đo; soạn sẵn thay đổi cần sửa để người làm sau khi Leader SEO duyệt. Dùng khi dựng đo lường lần đầu và mỗi khi nghi số đo bị sai sau khi website thay đổi."
-    }
+    "keo-so-kpi",
+    "kiem-ga4-chuyen-doi",
+    "kiem-gsc-bing",
+    "kiem-gtm"
    ]
   },
   {
-   "agent": "content",
+   "id": "viet-content",
+   "nhom": "seo",
+   "mo_ta": "Agent «Content» của MSC Clinic",
+   "duong_dan": "agents/content/",
    "skill": [
-    {
-     "ten": "dang-bai-website",
-     "tep": [
-      "agents/content/dang-bai-website/SKILL.md"
-     ],
-     "mo_ta": "Soạn sẵn gói đăng cho bài đã qua QC và Team SEO đã duyệt (HTML, meta, danh mục, ảnh, các bước đăng, cách hoàn tác) theo file danh sách bài viết; sau khi Team SEO đăng thì kiểm bài live, kiểm điều kiện yêu cầu index và cập nhật file danh sách. Dùng ở luồng 05 · Bài SEO website, bước đăng bài, theo lô"
-    },
-    {
-     "ten": "ke-hoach-toi-uu-lai",
-     "tep": [
-      "agents/content/ke-hoach-toi-uu-lai/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch xử lý từng URL Leader SEO đã chọn từ bảng sàng lọc: đề xuất phần cần cập nhật theo checklist của nhóm bệnh, hoặc đề xuất gộp, 301, bỏ bài theo lô nhỏ để Leader SEO quyết, kèm số gốc và ngày đo lại sau 2–4 tuần (kết luận ở mốc này), thêm một lần đo theo dõi khoảng 8 tuần. Dùng ở luồng 07"
-    },
-    {
-     "ten": "sang-loc-content",
-     "tep": [
-      "agents/content/sang-loc-content/SKILL.md"
-     ],
-     "mo_ta": "Sàng lọc hằng tháng các bài đã xuất bản đủ 2–3 tháng bằng số GSC và GA4, xếp từng URL vào 3 nhóm bệnh (ít hoặc không traffic, tụt hạng, time on page dưới 20 giây) và ghi nguyên nhân ngoài nội dung, mức tụt, truy vấn chính để Leader SEO chọn bài cập nhật và `ke-hoach-toi-uu-lai` chọn đúng cách xử lý."
-    },
-    {
-     "ten": "thuc-thi-internal-link",
-     "tep": [
-      "agents/content/thuc-thi-internal-link/SKILL.md"
-     ],
-     "mo_ta": "Chèn internal link vào từng bài chuẩn bị đăng theo kế hoạch internal link và cấu trúc silo, lập file thống kê Internal Link, soạn danh sách link cần thêm vào bài đã đăng cho Team SEO sửa, và kiểm lại từng link sau khi bài lên. Dùng ở luồng 05 (lượt 1 trước khi đăng, lượt 2 sau khi Team SEO đăng) và "
-    },
-    {
-     "ten": "viet-bai",
-     "tep": [
-      "agents/content/viet-bai/SKILL.md"
-     ],
-     "mo_ta": "Viết bài SEO website của MSC theo brief, Compass và tài liệu MSC đã cấp ở Knowledge, đúng giọng thương hiệu, văn tự nhiên, soát hai lượt bằng máy soi văn bài dài, nộp Google Docs kèm ảnh và bản HTML ngữ nghĩa đúng bố cục blog. Dùng ở luồng 05 sau khi Team SEO duyệt outline, ở luồng 07 khi viết lại p"
-    },
-    {
-     "ten": "viet-brief",
-     "tep": [
-      "agents/content/viet-brief/SKILL.md"
-     ],
-     "mo_ta": "Viết brief (outline) cho từng bài SEO website của MSC theo quy trình 9 bước, từ Keyword Map, bộ LSI kèm số lần tối thiểu, Compass và tài liệu MSC đã cấp ở Knowledge, nộp file Google Docs và trang tính theo mẫu đính kèm. Dùng ở luồng 05 · Bài SEO website, bước dựng outline, trước khi giao bài cho age"
-    }
+    "dang-bai-website",
+    "ke-hoach-toi-uu-lai",
+    "sang-loc-content",
+    "thuc-thi-internal-link",
+    "viet-bai",
+    "viet-brief"
    ]
   },
   {
+   "id": "entity",
+   "nhom": "seo",
+   "mo_ta": "Agent «Entity» của MSC Clinic",
+   "duong_dan": "agents/entity/",
+   "skill": [
+    "audit-entity",
+    "author-social",
+    "brand-social",
+    "google-business-profile",
+    "kiem-tra-entity",
+    "nap-trang-thuc-the",
+    "schema"
+   ]
+  },
+  {
+   "id": "geo",
+   "nhom": "seo",
+   "mo_ta": "Agent «GEO» của MSC Clinic",
+   "duong_dan": "agents/geo/",
+   "skill": [
+    "quy-trinh-geo"
+   ]
+  },
+  {
+   "id": "backlink",
+   "nhom": "seo",
+   "mo_ta": "Agent «Offpage» của MSC Clinic",
+   "duong_dan": "agents/offpage/",
+   "skill": [
+    "audit-backlink",
+    "bao-pr",
+    "chien-luoc-offpage",
+    "forum",
+    "guest-post",
+    "social-page-seo",
+    "social-share",
+    "textlink-bao",
+    "user-search"
+   ]
+  },
+  {
+   "id": "qc-du-an",
+   "nhom": "seo",
+   "mo_ta": "Agent «QC» của MSC Clinic",
+   "duong_dan": "agents/qc/",
+   "skill": [
+    "crawl-lai-onsite",
+    "qc-content-chuyen-mon",
+    "qc-content-tieu-chuan",
+    "qc-link-7-ngay"
+   ]
+  },
+  {
+   "id": "onsite",
+   "nhom": "seo",
+   "mo_ta": "Agent «Technical SEO» của MSC Clinic",
+   "duong_dan": "agents/technical-seo/",
+   "skill": [
+    "audit-ky-thuat-dinh-ky",
+    "audit-technical",
+    "doc-tin-hieu-b0",
+    "ke-hoach-onsite",
+    "nghiem-thu-bo-content",
+    "ticket-dev",
+    "xu-ly-cannibalization"
+   ]
+  }
+ ],
+ "skill": [
+  {
+   "id": "bo-lsi",
+   "mo_ta": "Lên bộ 40–80 LSI (từ, ý và thực thể con liên quan) cho từng bài, mỗi URL đích trong bảng phân nhóm từ khoá, có giao số lần xuất hiện tối thiểu cho từng LSI; bộ lệch khoảng 40–80 thì ghi Cảnh báo và Tư vấn. Dùng khi dựng chiến lược lần đầu, sau khi có bảng phân nhóm từ khoá, và trong luồng 05 khi bài sắp giao agent Content chưa có bộ LSI; bộ LSI này là đầu vào của brief.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/bo-lsi/",
+   "tep": [
+    "SKILL.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/tu-khoa-cau-truc-theo-google.md"
+   ]
+  },
+  {
+   "id": "cau-truc-silo",
+   "mo_ta": "Dựng cấu trúc Silo / Topic Cluster phân tầng Level 0→3 và cấu trúc menu bám đúng silo đó cho website MSC, kèm sơ đồ mindmap và danh sách trang cần chỉnh, cần bổ sung. Dùng khi dựng chiến lược SEO lần đầu, sau khi Leader SEO chốt định hướng, trước khi phân nhóm từ khoá và lập Keyword Map; dùng lại khi Compass đổi danh sách dịch vụ.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/cau-truc-silo/",
+   "tep": [
+    "SKILL.md",
+    "references/tu-khoa-cau-truc-theo-google.md"
+   ]
+  },
+  {
+   "id": "chien-luoc-hub-spoke",
+   "mo_ta": "Dựng Chiến lược Content của website MSC theo cấu trúc hub–spoke, khớp Keyword Map, kèm bảng phân bổ content theo giai đoạn và bộ kỹ thuật viết áp dụng. Dùng khi dựng chiến lược lần đầu, sau khi có Keyword Map; dùng lại khi Compass đổi mục tiêu quý của Team SEO.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/chien-luoc-hub-spoke/",
+   "tep": [
+    "SKILL.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/van-tu-nhien.md"
+   ]
+  },
+  {
+   "id": "content-calendar",
+   "mo_ta": "Lập Content Calendar 6 tháng cho website MSC, mỗi bài có từ khoá chính, URL, giai đoạn, tháng và tuần đăng; số bài mỗi tháng lấy theo Compass › Mục tiêu quý của Team SEO và năng lực Team SEO do Quản lý Marketing chốt. Dùng khi dựng chiến lược lần đầu, sau khi có cấu trúc hub–spoke, và khi Compass đổi mục tiêu quý.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/content-calendar/",
+   "tep": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "id": "ke-hoach-internal-link",
+   "mo_ta": "Lập kế hoạch internal link chi tiết theo từng tầng cấu trúc silo cho website MSC, kèm bảng link URL nguồn → URL đích, bảng anchor và bảng chấm 4 tiêu chuẩn vàng (Relevance, Traffic, Clickable, Backlink Support), nộp tệp .xlsx. Dùng khi dựng chiến lược lần đầu, sau khi có cấu trúc silo; kế hoạch này là căn cứ chèn link khi đăng bài.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/ke-hoach-internal-link/",
+   "tep": [
+    "SKILL.md",
+    "references/tu-khoa-cau-truc-theo-google.md"
+   ]
+  },
+  {
+   "id": "keyword-map",
+   "mo_ta": "Lập Keyword Map của website MSC, mỗi dòng một URL đích và một từ khoá chính, bám cấu trúc silo, không từ khoá nào bị hai URL cùng nhận, kèm sơ đồ mindmap PNG · SVG · .mm · PDF. Dùng khi dựng chiến lược lần đầu, sau khi có cấu trúc silo và bảng phân nhóm từ khoá; dùng ở đầu luồng 05 để chọn từ khoá và trang đích cho bài; dùng khi cần đề xuất đổi Keyword Map sau khi đọc tín hiệu.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/keyword-map/",
+   "tep": [
+    "SKILL.md",
+    "references/keyword-map.md",
+    "references/tu-khoa-cau-truc-theo-google.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "master-plan",
+   "mo_ta": "Lập Plan SEO tổng thể cho website MSC, gồm tab «Tổng quan», tab «Mục tiêu & Nguồn lực» và Master Plan 6 tháng có đường cong kỳ vọng theo từng tháng, tổng bằng mục tiêu ở Compass › Mục tiêu quý từng team. Dùng khi dựng chiến lược lần đầu, sau khi đã có chiến lược content, Content Calendar và chiến lược offpage; dùng lại khi Compass đổi mục tiêu quý.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/master-plan/",
+   "tep": [
+    "SKILL.md",
+    "references/bao-cao-theo-google.md"
+   ]
+  },
+  {
+   "id": "phan-nhom-tu-khoa",
+   "mo_ta": "Gom danh sách từ khoá của website MSC thành các nhóm (cluster) theo search intent, chỉ rõ dạng trang, từ khoá chính và phụ của từng nhóm, gán mỗi nhóm đúng một URL đích trong silo. Dùng khi dựng chiến lược SEO lần đầu, sau khi có định hướng Leader SEO đã chốt và cấu trúc silo, trước khi lên bộ LSI và Keyword Map; dùng lại trong luồng 05 khi có từ khoá mới chưa thuộc nhóm nào.",
+   "nhom": "seo",
+   "agent": "chien-luoc-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chien-luoc-seo/phan-nhom-tu-khoa/",
+   "tep": [
+    "SKILL.md",
+    "references/tu-khoa-cau-truc-theo-google.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "keo-so-kpi",
+   "mo_ta": "Cập nhật bảng KPI SEO của website MSC trong Nexus (ranking, organic traffic, chuyển đổi đặt lịch, để lại số điện thoại, gọi, nhắn Zalo) bằng số kéo thẳng từ GSC, GA4, công cụ theo dõi thứ hạng và Nexus, so với baseline, đường cong kỳ vọng của Master Plan và mục tiêu quý ở Compass. Dùng mỗi tuần, đầu tháng và cuối quý.",
+   "nhom": "seo",
+   "agent": "do-luong",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chuyen-doi/keo-so-kpi/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md"
+   ]
+  },
+  {
+   "id": "kiem-ga4-chuyen-doi",
+   "mo_ta": "Kiểm GA4 và sự kiện chính (key event) đo chuyển đổi của website MSC - đặt lịch, để lại số điện thoại, bấm gọi hotline, nhắn Zalo - mỗi hành động có sự kiện chính riêng, đã bắn thử và nhận được dữ liệu; soạn sẵn cấu hình còn thiếu để người làm sau khi Leader SEO duyệt. Dùng khi dựng đo lường lần đầu và khi số chuyển đổi bất thường.",
+   "nhom": "seo",
+   "agent": "do-luong",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chuyen-doi/kiem-ga4-chuyen-doi/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "kiem-gsc-bing",
+   "mo_ta": "Kiểm Google Search Console và Bing Webmaster của website MSC - đã xác minh sở hữu, đã gửi sitemap, không có lỗi coverage nghiêm trọng trong báo cáo Page indexing, số GSC đã về Nexus. Dùng khi dựng đo lường lần đầu và trong các đợt sàng lọc kỹ thuật hằng tháng.",
+   "nhom": "seo",
+   "agent": "do-luong",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chuyen-doi/kiem-gsc-bing/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md",
+    "references/technical.md"
+   ]
+  },
+  {
+   "id": "kiem-gtm",
+   "mo_ta": "Kiểm việc cài Google Tag Manager trên website MSC - container đã chạy trên mọi trang, tag chạy thật khi xem bằng Preview, không trùng mã đo; soạn sẵn thay đổi cần sửa để người làm sau khi Leader SEO duyệt. Dùng khi dựng đo lường lần đầu và mỗi khi nghi số đo bị sai sau khi website thay đổi.",
+   "nhom": "seo",
+   "agent": "do-luong",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/chuyen-doi/kiem-gtm/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md"
+   ]
+  },
+  {
+   "id": "dang-bai-website",
+   "mo_ta": "Soạn sẵn gói đăng cho bài đã qua QC và Team SEO đã duyệt (HTML, meta, danh mục, ảnh, các bước đăng, cách hoàn tác) theo file danh sách bài viết; sau khi Team SEO đăng thì kiểm bài live, kiểm điều kiện yêu cầu index và cập nhật file danh sách. Dùng ở luồng 05 · Bài SEO website, bước đăng bài, theo lô.",
+   "nhom": "seo",
+   "agent": "viet-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/content/dang-bai-website/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md",
+    "references/html-ngu-nghia-bo-cuc-blog.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/tin-hieu-theo-google.md"
+   ]
+  },
+  {
+   "id": "ke-hoach-toi-uu-lai",
+   "mo_ta": "Lập kế hoạch xử lý từng URL Leader SEO đã chọn từ bảng sàng lọc: đề xuất phần cần cập nhật theo checklist của nhóm bệnh, hoặc đề xuất gộp, 301, bỏ bài theo lô nhỏ để Leader SEO quyết, kèm số gốc và ngày đo lại sau 2–4 tuần (kết luận ở mốc này), thêm một lần đo theo dõi khoảng 8 tuần. Dùng ở luồng 07 · Cập nhật bài cũ, sau `sang-loc-content`, và chạy lại ở mốc đo lại.",
+   "nhom": "seo",
+   "agent": "viet-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/content/ke-hoach-toi-uu-lai/",
+   "tep": [
+    "SKILL.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/van-tu-nhien.md"
+   ]
+  },
+  {
+   "id": "sang-loc-content",
+   "mo_ta": "Sàng lọc hằng tháng các bài đã xuất bản đủ 2–3 tháng bằng số GSC và GA4, xếp từng URL vào 3 nhóm bệnh (ít hoặc không traffic, tụt hạng, time on page dưới 20 giây) và ghi nguyên nhân ngoài nội dung, mức tụt, truy vấn chính để Leader SEO chọn bài cập nhật và `ke-hoach-toi-uu-lai` chọn đúng cách xử lý. Dùng ở luồng 07 · Cập nhật bài cũ, trước khi lập kế hoạch tối ưu lại.",
+   "nhom": "seo",
+   "agent": "viet-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/content/sang-loc-content/",
+   "tep": [
+    "SKILL.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "thuc-thi-internal-link",
+   "mo_ta": "Chèn internal link vào từng bài chuẩn bị đăng theo kế hoạch internal link và cấu trúc silo, lập file thống kê Internal Link, soạn danh sách link cần thêm vào bài đã đăng cho Team SEO sửa, và kiểm lại từng link sau khi bài lên. Dùng ở luồng 05 (lượt 1 trước khi đăng, lượt 2 sau khi Team SEO đăng) và luồng 07 khi bài cũ cần thêm link.",
+   "nhom": "seo",
+   "agent": "viet-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/content/thuc-thi-internal-link/",
+   "tep": [
+    "SKILL.md",
+    "references/keyword-map.md",
+    "references/tu-khoa-cau-truc-theo-google.md"
+   ]
+  },
+  {
+   "id": "viet-bai",
+   "mo_ta": "Viết bài SEO website của MSC theo brief, Compass và tài liệu MSC đã cấp ở Knowledge, đúng giọng thương hiệu, văn tự nhiên, soát hai lượt bằng máy soi văn bài dài, nộp Google Docs kèm ảnh và bản HTML ngữ nghĩa đúng bố cục blog. Dùng ở luồng 05 sau khi Team SEO duyệt outline, ở luồng 07 khi viết lại phần bài cũ, và khi QC trả bài về kèm danh sách lỗi.",
+   "nhom": "seo",
+   "agent": "viet-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/content/viet-bai/",
+   "tep": [
+    "SKILL.md",
+    "references/html-ngu-nghia-bo-cuc-blog.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/van-tu-nhien.md",
+    "references/y-te-ho-so-cong-ty.md",
+    "references/y-te-quy-tac-viet.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "viet-brief",
+   "mo_ta": "Viết brief (outline) cho từng bài SEO website của MSC theo quy trình 9 bước, từ Keyword Map, bộ LSI kèm số lần tối thiểu, Compass và tài liệu MSC đã cấp ở Knowledge, nộp file Google Docs và trang tính theo mẫu đính kèm. Dùng ở luồng 05 · Bài SEO website, bước dựng outline, trước khi giao bài cho agent Content.",
+   "nhom": "seo",
+   "agent": "viet-content",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/content/viet-brief/",
+   "tep": [
+    "SKILL.md",
+    "references/keyword-map.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/van-tu-nhien.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "audit-entity",
+   "mo_ta": "Chấm lại Entity và Schema của website MSC theo tieu-chuan/entity.md, sàng lọc hằng tháng và audit đầy đủ hằng quý, ra danh sách lỗi kèm skill phải làm lại. Dùng sau khi đã có kết quả kiem-tra-entity lần đầu.",
+   "nhom": "seo",
    "agent": "entity",
-   "skill": [
-    {
-     "ten": "audit-entity",
-     "tep": [
-      "agents/entity/audit-entity/SKILL.md"
-     ],
-     "mo_ta": "Chấm lại Entity và Schema của website MSC theo tieu-chuan/entity.md, sàng lọc hằng tháng và audit đầy đủ hằng quý, ra danh sách lỗi kèm skill phải làm lại. Dùng sau khi đã có kết quả kiem-tra-entity lần đầu."
-    },
-    {
-     "ten": "author-social",
-     "tep": [
-      "agents/entity/author-social/SKILL.md"
-     ],
-     "mo_ta": "Soạn bộ hồ sơ và sổ theo dõi tối thiểu 100 Author Social cho bác sĩ, chuyên gia MSC có trong Knowledge và có giấy đồng ý nêu tên, dùng ảnh chân dung thật và liên kết chéo về Brand Social; Team SEO tạo tài khoản sau khi Leader SEO duyệt. Dùng khi Knowledge đã có thông tin tác giả và đã có danh sách B"
-    },
-    {
-     "ten": "brand-social",
-     "tep": [
-      "agents/entity/brand-social/SKILL.md"
-     ],
-     "mo_ta": "Soạn bộ hồ sơ và sổ theo dõi tối thiểu 200 Brand Social của MSC đồng nhất NAP, mô tả = Meta Description + Địa chỉ + SĐT; Team SEO tạo tài khoản sau khi Leader SEO duyệt. Dùng khi Hồ sơ dự án đã có NAP, đã có Meta Description trang chủ, logo và banner."
-    },
-    {
-     "ten": "google-business-profile",
-     "tep": [
-      "agents/entity/google-business-profile/SKILL.md"
-     ],
-     "mo_ta": "Soạn hồ sơ Google Business Profile của MSC theo NAP ở Hồ sơ dự án, bộ 15–20 ảnh định vị, lịch chăm sóc hằng ngày (ảnh, bài GBP), nháp trả lời review và sổ theo dõi review của khách hàng thật của MSC. Dùng lần đầu khi lập hoặc nhận hồ sơ, sau đó mỗi ngày trong luồng Local SEO."
-    },
-    {
-     "ten": "kiem-tra-entity",
-     "tep": [
-      "agents/entity/kiem-tra-entity/SKILL.md"
-     ],
-     "mo_ta": "Search tên brand và tên bác sĩ, chuyên gia đứng tên trên Google, đếm số trang có kết quả đã xác thực (ngưỡng ít nhất 4–5 trang), ghi dấu hiệu Google tự hiển thị và gom bằng chứng 4 điều kiện Entity để nộp Leader SEO. Dùng khi đã có đầu ra của schema, nap-trang-thuc-the, google-business-profile, bran"
-    },
-    {
-     "ten": "nap-trang-thuc-the",
-     "tep": [
-      "agents/entity/nap-trang-thuc-the/SKILL.md"
-     ],
-     "mo_ta": "Đối chiếu NAP ở Header, Footer, trang Giới thiệu, trang Liên hệ với NAP ở Hồ sơ dự án, soạn nội dung các trang thực thể (Footer, Giới thiệu, Liên hệ, hồ sơ bác sĩ tác giả, chính sách) và soạn sẵn danh sách sửa để Quản trị website MSC làm sau khi Leader SEO duyệt. Dùng khi Hồ sơ dự án đã có NAP."
-    },
-    {
-     "ten": "schema",
-     "tep": [
-      "agents/entity/schema/SKILL.md"
-     ],
-     "mo_ta": "Soạn mã JSON-LD theo từng khuôn trang (Organization, WebSite, LocalBusiness, ProfilePage, Article, Product, BreadcrumbList), nối nhau bằng @id, kiểm không lỗi, rồi soạn sẵn gói cài để Quản trị website MSC cài sau khi Leader SEO duyệt. Dùng khi Hồ sơ dự án đã có NAP và đã có danh sách khuôn trang của"
-    }
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/entity/audit-entity/",
+   "tep": [
+    "SKILL.md",
+    "references/entity.md"
    ]
   },
   {
+   "id": "author-social",
+   "mo_ta": "Soạn bộ hồ sơ và sổ theo dõi tối thiểu 100 Author Social cho bác sĩ, chuyên gia MSC có trong Knowledge và có giấy đồng ý nêu tên, dùng ảnh chân dung thật và liên kết chéo về Brand Social; Team SEO tạo tài khoản sau khi Leader SEO duyệt. Dùng khi Knowledge đã có thông tin tác giả và đã có danh sách Brand Social chính.",
+   "nhom": "seo",
+   "agent": "entity",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/entity/author-social/",
+   "tep": [
+    "SKILL.md",
+    "references/entity.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "brand-social",
+   "mo_ta": "Soạn bộ hồ sơ và sổ theo dõi tối thiểu 200 Brand Social của MSC đồng nhất NAP, mô tả = Meta Description + Địa chỉ + SĐT; Team SEO tạo tài khoản sau khi Leader SEO duyệt. Dùng khi Hồ sơ dự án đã có NAP, đã có Meta Description trang chủ, logo và banner.",
+   "nhom": "seo",
+   "agent": "entity",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/entity/brand-social/",
+   "tep": [
+    "SKILL.md",
+    "references/entity.md"
+   ]
+  },
+  {
+   "id": "google-business-profile",
+   "mo_ta": "Soạn hồ sơ Google Business Profile của MSC theo NAP ở Hồ sơ dự án, bộ 15–20 ảnh định vị, lịch chăm sóc hằng ngày (ảnh, bài GBP), nháp trả lời review và sổ theo dõi review của khách hàng thật của MSC. Dùng lần đầu khi lập hoặc nhận hồ sơ, sau đó mỗi ngày trong luồng Local SEO.",
+   "nhom": "seo",
+   "agent": "entity",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/entity/google-business-profile/",
+   "tep": [
+    "SKILL.md",
+    "references/entity.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "kiem-tra-entity",
+   "mo_ta": "Search tên brand và tên bác sĩ, chuyên gia đứng tên trên Google, đếm số trang có kết quả đã xác thực (ngưỡng ít nhất 4–5 trang), ghi dấu hiệu Google tự hiển thị và gom bằng chứng 4 điều kiện Entity để nộp Leader SEO. Dùng khi đã có đầu ra của schema, nap-trang-thuc-the, google-business-profile, brand-social, author-social.",
+   "nhom": "seo",
+   "agent": "entity",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/entity/kiem-tra-entity/",
+   "tep": [
+    "SKILL.md",
+    "references/entity.md"
+   ]
+  },
+  {
+   "id": "nap-trang-thuc-the",
+   "mo_ta": "Đối chiếu NAP ở Header, Footer, trang Giới thiệu, trang Liên hệ với NAP ở Hồ sơ dự án, soạn nội dung các trang thực thể (Footer, Giới thiệu, Liên hệ, hồ sơ bác sĩ tác giả, chính sách) và soạn sẵn danh sách sửa để Quản trị website MSC làm sau khi Leader SEO duyệt. Dùng khi Hồ sơ dự án đã có NAP.",
+   "nhom": "seo",
+   "agent": "entity",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/entity/nap-trang-thuc-the/",
+   "tep": [
+    "SKILL.md",
+    "references/entity.md"
+   ]
+  },
+  {
+   "id": "schema",
+   "mo_ta": "Soạn mã JSON-LD theo từng khuôn trang (Organization, WebSite, LocalBusiness, ProfilePage, Article, Product, BreadcrumbList), nối nhau bằng @id, kiểm không lỗi, rồi soạn sẵn gói cài để Quản trị website MSC cài sau khi Leader SEO duyệt. Dùng khi Hồ sơ dự án đã có NAP và đã có danh sách khuôn trang của website MSC.",
+   "nhom": "seo",
+   "agent": "entity",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/entity/schema/",
+   "tep": [
+    "SKILL.md",
+    "references/entity.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "quy-trinh-geo",
+   "mo_ta": "Chạy quy trình GEO cho website MSC theo 5 bước: đo nền MSC Clinic / Mescells được nhắc tên và trích dẫn trên ChatGPT, Gemini và AI Overviews, Perplexity, Copilot bằng câu hỏi viết như người bệnh thật hỏi AI; kiểm quyền bot AI và quyền «Search generative AI»; chấm nội dung theo phần B tiêu chuẩn viết bài; nối sang các skill entity; kiểm trang giá dịch vụ cho agent. Dùng khi Leader SEO giao việc GEO, khi cần số đo Brand Mention và Citation, hoặc khi cần biết vì sao AI không nhắc tới MSC.",
+   "nhom": "seo",
    "agent": "geo",
-   "skill": [
-    {
-     "ten": "quy-trinh-geo",
-     "tep": [
-      "agents/geo/quy-trinh-geo/SKILL.md",
-      "agents/geo/quy-trinh-geo/references/bot-ai.md",
-      "agents/geo/quy-trinh-geo/references/do-nen.md",
-      "agents/geo/quy-trinh-geo/references/web-ban-hang-cho-agent.md"
-     ],
-     "mo_ta": "Chạy quy trình GEO cho website MSC theo 5 bước: đo nền MSC Clinic / Mescells được nhắc tên và trích dẫn trên ChatGPT, Gemini và AI Overviews, Perplexity, Copilot bằng câu hỏi viết như người bệnh thật hỏi AI; kiểm quyền bot AI và quyền «Search generative AI»; chấm nội dung theo phần B tiêu chuẩn viết"
-    }
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/geo/quy-trinh-geo/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md",
+    "references/keyword-map.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/technical-trich.md",
+    "references/tin-hieu-theo-google-trich.md",
+    "references/y-te.md"
    ]
   },
   {
-   "agent": "offpage",
-   "skill": [
-    {
-     "ten": "audit-backlink",
-     "tep": [
-      "agents/offpage/audit-backlink/SKILL.md"
-     ],
-     "mo_ta": "Rà toàn bộ sổ theo dõi offpage và hồ sơ backlink của website MSC để tìm backlink độc hại, backlink không index, backlink chết, kèm đề xuất xử lý từng link. Dùng mỗi tháng để sàng lọc, mỗi quý để audit đầy đủ."
-    },
-    {
-     "ten": "bao-pr",
-     "tep": [
-      "agents/offpage/bao-pr/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch đợt báo PR và báo tỉnh (đầu báo dofollow, bài viết, anchor, URL đích), ghi sổ theo dõi offpage và theo dõi index; Team SEO đặt bài, thanh toán sau khi Leader SEO duyệt. Dùng từ tháng 2 của chiến lược offpage, cho cụm đạt ngưỡng tín hiệu đẩy link và URL thuộc dải được phép."
-    },
-    {
-     "ten": "chien-luoc-offpage",
-     "tep": [
-      "agents/offpage/chien-luoc-offpage/SKILL.md"
-     ],
-     "mo_ta": "Soạn Chiến lược Offpage 6 tháng cho website MSC gồm mix theo tier, tỉ lệ anchor, tốc độ theo tháng và danh mục nguồn, khớp ngân sách offpage Quản lý Marketing đã chốt; Leader SEO lập, Quản lý Marketing duyệt ngân sách. Dùng lần đầu khi đã có cấu trúc silo và Keyword Map, chạy lại khi ngân sách hoặc "
-    },
-    {
-     "ten": "forum",
-     "tep": [
-      "agents/offpage/forum/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch đợt bài forum và kênh phụ (Profile Forum, GOV hỏi đáp, Edu nước ngoài), soạn bài và link trần, ghi sổ theo dõi offpage, theo dõi bài còn sống; Team SEO tạo tài khoản và đăng sau khi Leader SEO duyệt. Dùng mỗi tháng để tăng trust cho bài blog và URL SEO đã nhận đúng URL."
-    },
-    {
-     "ten": "guest-post",
-     "tep": [
-      "agents/offpage/guest-post/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch đợt guest post và TOPLIST (website đăng, đề bài, bài viết, anchor, URL đích), ghi sổ theo dõi offpage và theo dõi index; Team SEO đặt bài, thanh toán sau khi Leader SEO duyệt. Dùng từ tháng 2 của chiến lược offpage, cho cụm đạt ngưỡng tín hiệu đẩy link và URL thuộc dải được phép. Báo tỉ"
-    },
-    {
-     "ten": "social-page-seo",
-     "tep": [
-      "agents/offpage/social-page-seo/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch và bộ hồ sơ Social cho từng URL SEO (tên, mô tả, link, ảnh), 100 social/URL khi page đã ổn, dưới 10 khi chưa ổn; Team SEO tạo tài khoản sau khi Leader SEO duyệt. Dùng mỗi tháng từ tháng 2 của chiến lược offpage, sau khi Brand Social, GBP và Schema đã xong."
-    },
-    {
-     "ten": "social-share",
-     "tep": [
-      "agents/offpage/social-share/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch chia sẻ các bài vừa đăng lên kênh social và cộng đồng (thêm Reddit), soạn bản không link và bản có link cho từng bài theo quy tắc từng nền tảng; Team SEO đăng bằng tài khoản chính danh của MSC sau khi Leader SEO duyệt. Dùng sau mỗi lô bài của luồng Bài SEO website đã lên trang."
-    },
-    {
-     "ten": "textlink-bao",
-     "tep": [
-      "agents/offpage/textlink-bao/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch từng đợt textlink báo (URL, số link, anchor, bài báo đặt link), ghi sổ theo dõi offpage và theo dõi sau build; Team SEO đặt mua, thanh toán sau khi Leader SEO duyệt. Dùng từ tháng 3 của chiến lược offpage, cho cụm đạt ngưỡng tín hiệu đẩy link và URL thuộc dải được phép."
-    },
-    {
-     "ten": "user-search",
-     "tep": [
-      "agents/offpage/user-search/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch User Search tháng và ghi nhật ký chạy hằng ngày theo tiêu chuẩn 10–15 user/ngày, cú pháp theo vị trí từ khoá; Team SEO chạy sau khi Leader SEO duyệt. Dùng mỗi tháng sau khi có bảng tín hiệu đẩy link, cho URL trong danh sách đề xuất đẩy."
-    }
+   "id": "audit-backlink",
+   "mo_ta": "Rà toàn bộ sổ theo dõi offpage và hồ sơ backlink của website MSC để tìm backlink độc hại, backlink không index, backlink chết, kèm đề xuất xử lý từng link. Dùng mỗi tháng để sàng lọc, mỗi quý để audit đầy đủ.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/audit-backlink/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md"
    ]
   },
   {
-   "agent": "qc",
-   "skill": [
-    {
-     "ten": "crawl-lai-onsite",
-     "tep": [
-      "agents/qc/crawl-lai-onsite/SKILL.md"
-     ],
-     "mo_ta": "Crawl lại toàn site sau khi Quản trị website MSC báo đã sửa xong các ticket onsite và chấm độc lập từng mục P0, P1 của kế hoạch onsite là pass hay chưa pass, ra biên bản có tỉ lệ pass làm bằng chứng để Leader SEO xác nhận đã sửa. Dùng trong luồng 06 · Technical SEO hằng tuần, ở mốc crawl lại của kế "
-    },
-    {
-     "ten": "qc-content-chuyen-mon",
-     "tep": [
-      "agents/qc/qc-content-chuyen-mon/SKILL.md"
-     ],
-     "mo_ta": "Chấm độc lập lớp chuyên môn của bài viết theo tiêu chuẩn kỹ thuật viết bài, văn tự nhiên và Compass › Luật không làm (gồm luật quảng cáo y tế), nêu đúng đoạn không đạt, ghi Cảnh báo và Tư vấn khi bài lệch một số chuẩn linh hoạt để người duyệt quyết. Dùng trong luồng 05 và 07 (lớp 1), mỗi khi agent C"
-    },
-    {
-     "ten": "qc-content-tieu-chuan",
-     "tep": [
-      "agents/qc/qc-content-tieu-chuan/SKILL.md"
-     ],
-     "mo_ta": "Chấm độc lập lớp tiêu chuẩn của bài viết theo HTML ngữ nghĩa, bố cục trang blog và dấu vết văn máy trên mã HTML, nêu đúng thẻ và vị trí không đạt. Dùng trong luồng 05 và 07 (lớp 2), mỗi khi agent Content nộp bài hoặc nộp lại bài đã sửa, trước khi Team SEO duyệt."
-    },
-    {
-     "ten": "qc-link-7-ngay",
-     "tep": [
-      "agents/qc/qc-link-7-ngay/SKILL.md"
-     ],
-     "mo_ta": "Chấm độc lập từng link của một đợt đặt link đúng 7 ngày sau khi đặt, tính tỉ lệ đạt của đợt (ngưỡng ≥ 90%), lập danh sách link phải đổi hoặc hoàn tiền và đối chiếu với báo cáo Liên kết của Search Console. Dùng sau mỗi đợt textlink, guest post, báo PR, báo tỉnh, TOPLIST, forum, social cho Page SEO."
-    }
+   "id": "bao-pr",
+   "mo_ta": "Lập kế hoạch đợt báo PR và báo tỉnh (đầu báo dofollow, bài viết, anchor, URL đích), ghi sổ theo dõi offpage và theo dõi index; Team SEO đặt bài, thanh toán sau khi Leader SEO duyệt. Dùng từ tháng 2 của chiến lược offpage, cho cụm đạt ngưỡng tín hiệu đẩy link và URL thuộc dải được phép.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/bao-pr/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/entity.md",
+    "references/nguong-b0-trich.md",
+    "references/y-te.md"
    ]
   },
   {
-   "agent": "technical-seo",
-   "skill": [
-    {
-     "ten": "audit-ky-thuat-dinh-ky",
-     "tep": [
-      "agents/technical-seo/audit-ky-thuat-dinh-ky/SKILL.md"
-     ],
-     "mo_ta": "Crawl lại website MSC theo định kỳ, so với lần crawl trước để tìm lỗi mới, hồi quy và thay đổi nằm ngoài nhật ký SEO. Là bước quét của luồng 06 · Technical SEO hằng tuần; mỗi tháng một lần sàng lọc và mỗi quý một lần audit đầy đủ 26 hạng mục, chấm riêng 5 hạng mục bổ sung theo Google và CS1–CS3."
-    },
-    {
-     "ten": "audit-technical",
-     "tep": [
-      "agents/technical-seo/audit-technical/SKILL.md"
-     ],
-     "mo_ta": "Crawl website MSC và chấm đủ 26 hạng mục Tiêu chuẩn Technical, chấm riêng 5 hạng mục bổ sung theo Google và CS1–CS3 (Crawl stats), ra báo cáo audit có URL và bằng chứng cho từng lỗi. Dùng một lần khi bắt đầu làm technical cho website, trước khi lập kế hoạch onsite và chạy luồng 06."
-    },
-    {
-     "ten": "doc-tin-hieu-b0",
-     "tep": [
-      "agents/technical-seo/doc-tin-hieu-b0/SKILL.md"
-     ],
-     "mo_ta": "Đọc ba tín hiệu B.0 từ GSC, rank tracker và SERP, chấm từng cụm so với ngưỡng, phân từng từ khoá vào dải vị trí và đề xuất danh sách URL được đẩy link cho Leader SEO. Dùng mỗi tháng, trước khi lập kế hoạch offpage."
-    },
-    {
-     "ten": "ke-hoach-onsite",
-     "tep": [
-      "agents/technical-seo/ke-hoach-onsite/SKILL.md"
-     ],
-     "mo_ta": "Lập kế hoạch onsite phân cấp P0 / P1 / P2 từ báo cáo audit và yêu cầu bố cục các trang, mỗi dòng có việc cần làm, phạm vi URL, người làm và điều kiện đạt khi kiểm lại. Là bước xếp lỗi theo ưu tiên của luồng 06 · Technical SEO hằng tuần; lần đầu chạy ngay sau `audit-technical`, trước `ticket-dev`."
-    },
-    {
-     "ten": "nghiem-thu-bo-content",
-     "tep": [
-      "agents/technical-seo/nghiem-thu-bo-content/SKILL.md"
-     ],
-     "mo_ta": "Đánh giá một bộ content theo cụm sau 6–8 tuần index, rẽ nhánh tình huống A (không lên TOP 100, chẩn đoán 4 bậc) hoặc tình huống B (lên sai URL); chỉ đề xuất mở ngân sách offpage khi đạt cả ba tín hiệu. Dùng mỗi tháng cho cụm bài đã đăng ở luồng 05, trước khi lập kế hoạch offpage."
-    },
-    {
-     "ten": "ticket-dev",
-     "tep": [
-      "agents/technical-seo/ticket-dev/SKILL.md"
-     ],
-     "mo_ta": "Soạn danh sách việc sửa onsite từ kế hoạch onsite đã duyệt; mỗi việc có mô tả, tệp hoặc cấu hình sẽ sửa, người làm, cách kiểm sau sửa và cách hoàn tác, để Ops lập ticket cho Quản trị website MSC; sau khi người làm báo xong thì agent kiểm lại live. Dùng trong luồng 06 · Technical SEO hằng tuần, sau `"
-    },
-    {
-     "ten": "xu-ly-cannibalization",
-     "tep": [
-      "agents/technical-seo/xu-ly-cannibalization/SKILL.md"
-     ],
-     "mo_ta": "Xác nhận từ khoá lệch URL, gắn nhãn ca trùng nội dung, xếp vào một trong bốn dạng lệch, đề xuất bước sửa theo chi phí tăng dần, đo lại sau 2–4 tuần, leo thang sau tối đa 2 vòng. Dùng khi `doc-tin-hieu-b0` hoặc `nghiem-thu-bo-content` ghi nhận từ khoá lệch URL, trượt test brand hoặc vi phạm điều kiện"
-    }
+   "id": "chien-luoc-offpage",
+   "mo_ta": "Soạn Chiến lược Offpage 6 tháng cho website MSC gồm mix theo tier, tỉ lệ anchor, tốc độ theo tháng và danh mục nguồn, khớp ngân sách offpage Quản lý Marketing đã chốt; Leader SEO lập, Quản lý Marketing duyệt ngân sách. Dùng lần đầu khi đã có cấu trúc silo và Keyword Map, chạy lại khi ngân sách hoặc Keyword Map đổi.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/chien-luoc-offpage/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/keyword-map.md",
+    "references/nguong-b0.md"
+   ]
+  },
+  {
+   "id": "forum",
+   "mo_ta": "Lập kế hoạch đợt bài forum và kênh phụ (Profile Forum, GOV hỏi đáp, Edu nước ngoài), soạn bài và link trần, ghi sổ theo dõi offpage, theo dõi bài còn sống; Team SEO tạo tài khoản và đăng sau khi Leader SEO duyệt. Dùng mỗi tháng để tăng trust cho bài blog và URL SEO đã nhận đúng URL.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/forum/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/entity.md",
+    "references/nguong-b0-trich.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "guest-post",
+   "mo_ta": "Lập kế hoạch đợt guest post và TOPLIST (website đăng, đề bài, bài viết, anchor, URL đích), ghi sổ theo dõi offpage và theo dõi index; Team SEO đặt bài, thanh toán sau khi Leader SEO duyệt. Dùng từ tháng 2 của chiến lược offpage, cho cụm đạt ngưỡng tín hiệu đẩy link và URL thuộc dải được phép. Báo tỉnh, báo PR thuộc skill bao-pr.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/guest-post/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/entity.md",
+    "references/nguong-b0-trich.md"
+   ]
+  },
+  {
+   "id": "social-page-seo",
+   "mo_ta": "Lập kế hoạch và bộ hồ sơ Social cho từng URL SEO (tên, mô tả, link, ảnh), 100 social/URL khi page đã ổn, dưới 10 khi chưa ổn; Team SEO tạo tài khoản sau khi Leader SEO duyệt. Dùng mỗi tháng từ tháng 2 của chiến lược offpage, sau khi Brand Social, GBP và Schema đã xong.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/social-page-seo/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/entity.md",
+    "references/nguong-b0-trich.md"
+   ]
+  },
+  {
+   "id": "social-share",
+   "mo_ta": "Lập kế hoạch chia sẻ các bài vừa đăng lên kênh social và cộng đồng (thêm Reddit), soạn bản không link và bản có link cho từng bài theo quy tắc từng nền tảng; Team SEO đăng bằng tài khoản chính danh của MSC sau khi Leader SEO duyệt. Dùng sau mỗi lô bài của luồng Bài SEO website đã lên trang.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/social-share/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md"
+   ]
+  },
+  {
+   "id": "textlink-bao",
+   "mo_ta": "Lập kế hoạch từng đợt textlink báo (URL, số link, anchor, bài báo đặt link), ghi sổ theo dõi offpage và theo dõi sau build; Team SEO đặt mua, thanh toán sau khi Leader SEO duyệt. Dùng từ tháng 3 của chiến lược offpage, cho cụm đạt ngưỡng tín hiệu đẩy link và URL thuộc dải được phép.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/textlink-bao/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/nguong-b0.md"
+   ]
+  },
+  {
+   "id": "user-search",
+   "mo_ta": "Lập kế hoạch User Search tháng và ghi nhật ký chạy hằng ngày theo tiêu chuẩn 10–15 user/ngày, cú pháp theo vị trí từ khoá; Team SEO chạy sau khi Leader SEO duyệt. Dùng mỗi tháng sau khi có bảng tín hiệu đẩy link, cho URL trong danh sách đề xuất đẩy.",
+   "nhom": "seo",
+   "agent": "backlink",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/offpage/user-search/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/nguong-b0.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "crawl-lai-onsite",
+   "mo_ta": "Crawl lại toàn site sau khi Quản trị website MSC báo đã sửa xong các ticket onsite và chấm độc lập từng mục P0, P1 của kế hoạch onsite là pass hay chưa pass, ra biên bản có tỉ lệ pass làm bằng chứng để Leader SEO xác nhận đã sửa. Dùng trong luồng 06 · Technical SEO hằng tuần, ở mốc crawl lại của kế hoạch onsite.",
+   "nhom": "seo",
+   "agent": "qc-du-an",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/qc/crawl-lai-onsite/",
+   "tep": [
+    "SKILL.md",
+    "references/technical.md"
+   ]
+  },
+  {
+   "id": "qc-content-chuyen-mon",
+   "mo_ta": "Chấm độc lập lớp chuyên môn của bài viết theo tiêu chuẩn kỹ thuật viết bài, văn tự nhiên và Compass › Luật không làm (gồm luật quảng cáo y tế), nêu đúng đoạn không đạt, ghi Cảnh báo và Tư vấn khi bài lệch một số chuẩn linh hoạt để người duyệt quyết. Dùng trong luồng 05 và 07 (lớp 1), mỗi khi agent Content nộp bài hoặc nộp lại bài đã sửa, trước khi Team SEO duyệt.",
+   "nhom": "seo",
+   "agent": "qc-du-an",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/qc/qc-content-chuyen-mon/",
+   "tep": [
+    "SKILL.md",
+    "references/ky-thuat-viet-bai.md",
+    "references/van-tu-nhien.md",
+    "references/y-te-ho-so-cong-ty.md",
+    "references/y-te-quy-tac-viet.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "qc-content-tieu-chuan",
+   "mo_ta": "Chấm độc lập lớp tiêu chuẩn của bài viết theo HTML ngữ nghĩa, bố cục trang blog và dấu vết văn máy trên mã HTML, nêu đúng thẻ và vị trí không đạt. Dùng trong luồng 05 và 07 (lớp 2), mỗi khi agent Content nộp bài hoặc nộp lại bài đã sửa, trước khi Team SEO duyệt.",
+   "nhom": "seo",
+   "agent": "qc-du-an",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/qc/qc-content-tieu-chuan/",
+   "tep": [
+    "SKILL.md",
+    "references/html-ngu-nghia-bo-cuc-blog.md",
+    "references/van-tu-nhien.md",
+    "references/y-te.md"
+   ]
+  },
+  {
+   "id": "qc-link-7-ngay",
+   "mo_ta": "Chấm độc lập từng link của một đợt đặt link đúng 7 ngày sau khi đặt, tính tỉ lệ đạt của đợt (ngưỡng ≥ 90%), lập danh sách link phải đổi hoặc hoàn tiền và đối chiếu với báo cáo Liên kết của Search Console. Dùng sau mỗi đợt textlink, guest post, báo PR, báo tỉnh, TOPLIST, forum, social cho Page SEO.",
+   "nhom": "seo",
+   "agent": "qc-du-an",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/qc/qc-link-7-ngay/",
+   "tep": [
+    "SKILL.md",
+    "references/dinh-muc-offpage.md",
+    "references/entity.md"
+   ]
+  },
+  {
+   "id": "audit-ky-thuat-dinh-ky",
+   "mo_ta": "Crawl lại website MSC theo định kỳ, so với lần crawl trước để tìm lỗi mới, hồi quy và thay đổi nằm ngoài nhật ký SEO. Là bước quét của luồng 06 · Technical SEO hằng tuần; mỗi tháng một lần sàng lọc và mỗi quý một lần audit đầy đủ 26 hạng mục, chấm riêng 5 hạng mục bổ sung theo Google và CS1–CS3.",
+   "nhom": "seo",
+   "agent": "onsite",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/technical-seo/audit-ky-thuat-dinh-ky/",
+   "tep": [
+    "SKILL.md",
+    "references/technical.md"
+   ]
+  },
+  {
+   "id": "audit-technical",
+   "mo_ta": "Crawl website MSC và chấm đủ 26 hạng mục Tiêu chuẩn Technical, chấm riêng 5 hạng mục bổ sung theo Google và CS1–CS3 (Crawl stats), ra báo cáo audit có URL và bằng chứng cho từng lỗi. Dùng một lần khi bắt đầu làm technical cho website, trước khi lập kế hoạch onsite và chạy luồng 06.",
+   "nhom": "seo",
+   "agent": "onsite",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/technical-seo/audit-technical/",
+   "tep": [
+    "SKILL.md",
+    "references/technical.md"
+   ]
+  },
+  {
+   "id": "doc-tin-hieu-b0",
+   "mo_ta": "Đọc ba tín hiệu B.0 từ GSC, rank tracker và SERP, chấm từng cụm so với ngưỡng, phân từng từ khoá vào dải vị trí và đề xuất danh sách URL được đẩy link cho Leader SEO. Dùng mỗi tháng, trước khi lập kế hoạch offpage.",
+   "nhom": "seo",
+   "agent": "onsite",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/technical-seo/doc-tin-hieu-b0/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md",
+    "references/keyword-map.md",
+    "references/nguong-b0.md",
+    "references/tin-hieu-theo-google-trich.md"
+   ]
+  },
+  {
+   "id": "ke-hoach-onsite",
+   "mo_ta": "Lập kế hoạch onsite phân cấp P0 / P1 / P2 từ báo cáo audit và yêu cầu bố cục các trang, mỗi dòng có việc cần làm, phạm vi URL, người làm và điều kiện đạt khi kiểm lại. Là bước xếp lỗi theo ưu tiên của luồng 06 · Technical SEO hằng tuần; lần đầu chạy ngay sau `audit-technical`, trước `ticket-dev`.",
+   "nhom": "seo",
+   "agent": "onsite",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/technical-seo/ke-hoach-onsite/",
+   "tep": [
+    "SKILL.md",
+    "references/technical.md",
+    "references/thuc-thi-onsite-trich.md"
+   ]
+  },
+  {
+   "id": "nghiem-thu-bo-content",
+   "mo_ta": "Đánh giá một bộ content theo cụm sau 6–8 tuần index, rẽ nhánh tình huống A (không lên TOP 100, chẩn đoán 4 bậc) hoặc tình huống B (lên sai URL); chỉ đề xuất mở ngân sách offpage khi đạt cả ba tín hiệu. Dùng mỗi tháng cho cụm bài đã đăng ở luồng 05, trước khi lập kế hoạch offpage.",
+   "nhom": "seo",
+   "agent": "onsite",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/technical-seo/nghiem-thu-bo-content/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md",
+    "references/nguong-b0.md",
+    "references/tin-hieu-theo-google.md"
+   ]
+  },
+  {
+   "id": "ticket-dev",
+   "mo_ta": "Soạn danh sách việc sửa onsite từ kế hoạch onsite đã duyệt; mỗi việc có mô tả, tệp hoặc cấu hình sẽ sửa, người làm, cách kiểm sau sửa và cách hoàn tác, để Ops lập ticket cho Quản trị website MSC; sau khi người làm báo xong thì agent kiểm lại live. Dùng trong luồng 06 · Technical SEO hằng tuần, sau `ke-hoach-onsite`.",
+   "nhom": "seo",
+   "agent": "onsite",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/technical-seo/ticket-dev/",
+   "tep": [
+    "SKILL.md",
+    "references/technical.md",
+    "references/thuc-thi-onsite-trich.md"
+   ]
+  },
+  {
+   "id": "xu-ly-cannibalization",
+   "mo_ta": "Xác nhận từ khoá lệch URL, gắn nhãn ca trùng nội dung, xếp vào một trong bốn dạng lệch, đề xuất bước sửa theo chi phí tăng dần, đo lại sau 2–4 tuần, leo thang sau tối đa 2 vòng. Dùng khi `doc-tin-hieu-b0` hoặc `nghiem-thu-bo-content` ghi nhận từ khoá lệch URL, trượt test brand hoặc vi phạm điều kiện chặn cứng.",
+   "nhom": "seo",
+   "agent": "onsite",
+   "trang_thai": "da-duyet",
+   "duong_dan": "agents/technical-seo/xu-ly-cannibalization/",
+   "tep": [
+    "SKILL.md",
+    "references/do-luong.md",
+    "references/keyword-map.md",
+    "references/nguong-b0.md",
+    "references/thuc-thi-onsite-trich.md",
+    "references/tin-hieu-theo-google-trich.md"
    ]
   }
  ],
  "tieu_chuan": [
-  "tieu-chuan/bao-cao-theo-google.md",
-  "tieu-chuan/dinh-muc-offpage.md",
-  "tieu-chuan/do-luong.md",
-  "tieu-chuan/entity.md",
-  "tieu-chuan/html-ngu-nghia-bo-cuc-blog.md",
-  "tieu-chuan/keyword-map.md",
-  "tieu-chuan/ky-thuat-viet-bai.md",
-  "tieu-chuan/nguong-b0.md",
-  "tieu-chuan/quyen-truy-cap-theo-google.md",
-  "tieu-chuan/technical.md",
-  "tieu-chuan/thuc-thi-onsite.md",
-  "tieu-chuan/tin-hieu-theo-google.md",
-  "tieu-chuan/tu-khoa-cau-truc-theo-google.md",
-  "tieu-chuan/van-tu-nhien.md",
-  "tieu-chuan/y-te.md"
- ],
- "nganh": [
-  "nganh/README.md",
-  "nganh/y-te/README.md",
-  "nganh/y-te/ho-so-cong-ty.md",
-  "nganh/y-te/quy-tac-viet.md"
+  {
+   "id": "bao-cao-theo-google",
+   "ten": "Tiêu chuẩn Báo cáo và kế hoạch theo Google",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/bao-cao-theo-google.md"
+  },
+  {
+   "id": "dinh-muc-offpage",
+   "ten": "Định mức Offpage",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/dinh-muc-offpage.md"
+  },
+  {
+   "id": "do-luong",
+   "ten": "Tiêu chuẩn Đo lường",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/do-luong.md"
+  },
+  {
+   "id": "entity",
+   "ten": "Tiêu chuẩn Entity",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/entity.md"
+  },
+  {
+   "id": "html-ngu-nghia-bo-cuc-blog",
+   "ten": "Tiêu chuẩn HTML ngữ nghĩa và bố cục trang blog",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/html-ngu-nghia-bo-cuc-blog.md"
+  },
+  {
+   "id": "keyword-map",
+   "ten": "Tiêu chuẩn Keyword Map",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/keyword-map.md"
+  },
+  {
+   "id": "ky-thuat-viet-bai",
+   "ten": "Tiêu chuẩn kỹ thuật viết bài",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/ky-thuat-viet-bai.md"
+  },
+  {
+   "id": "nguong-b0",
+   "ten": "Tín hiệu B.0: đề xuất đẩy mạnh Offpage",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/nguong-b0.md"
+  },
+  {
+   "id": "quyen-truy-cap-theo-google",
+   "ten": "Quyền truy cập các nền tảng Google: vai trò, cách cấp, cách kiểm",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/quyen-truy-cap-theo-google.md"
+  },
+  {
+   "id": "technical",
+   "ten": "Tiêu chuẩn Technical (Onsite)",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/technical.md"
+  },
+  {
+   "id": "thuc-thi-onsite",
+   "ten": "Thực thi onsite theo hướng dẫn của Google",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/thuc-thi-onsite.md"
+  },
+  {
+   "id": "tin-hieu-theo-google",
+   "ten": "Tín hiệu B.0, nghiệm thu, cannibalization và bài mới đăng: đọc số và sửa theo Google",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/tin-hieu-theo-google.md"
+  },
+  {
+   "id": "tu-khoa-cau-truc-theo-google",
+   "ten": "Từ khoá và cấu trúc theo hướng dẫn của Google",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/tu-khoa-cau-truc-theo-google.md"
+  },
+  {
+   "id": "van-tu-nhien",
+   "ten": "Tiêu chuẩn văn tự nhiên",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/van-tu-nhien.md"
+  },
+  {
+   "id": "y-te",
+   "ten": "Tiêu chuẩn nội dung y tế của MSC",
+   "dinh_dang": "md",
+   "duong_dan": "tieu-chuan/y-te.md"
+  },
+  {
+   "id": "y-te-ho-so-cong-ty",
+   "ten": "Hồ sơ công ty — MSC Clinic",
+   "dinh_dang": "md",
+   "duong_dan": "nganh/y-te/ho-so-cong-ty.md"
+  },
+  {
+   "id": "y-te-quy-tac-viet",
+   "ten": "Quy tắc viết — MSC Clinic",
+   "dinh_dang": "md",
+   "duong_dan": "nganh/y-te/quy-tac-viet.md"
+  }
  ],
  "bieu_mau": [
-  "bieu-mau/1-zc6tyvV0-1688938853.csv",
-  "bieu-mau/1-zc6tyvV0.csv",
-  "bieu-mau/15NsG0ZIAP.csv",
-  "bieu-mau/1Aj--65GC4-0.csv",
-  "bieu-mau/1BtmddGH0n-1880750644.csv",
-  "bieu-mau/1F5IAhk9MB.csv",
-  "bieu-mau/1Mb0g32TzY.csv",
-  "bieu-mau/1Zjuh3sLg7-22460889.csv",
-  "bieu-mau/1Zjuh3sLg7-807964650.csv",
-  "bieu-mau/1f0JlYBxko.csv",
-  "bieu-mau/1frB2FS7wl-1795372818.csv",
-  "bieu-mau/1kmwul52J_-1994161652.csv",
-  "bieu-mau/1pIi1mhCn3-1555680908.csv",
-  "bieu-mau/1vAYShvabt.csv",
-  "bieu-mau/1vwk04pGpO-1540877308.csv",
-  "bieu-mau/1vz1xxhUJZ.csv",
-  "bieu-mau/DANH-SACH.md"
+  {
+   "id": "1-zc6tyvV0-1688938853",
+   "ten": "1-zc6tyvV0-1688938853",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1-zc6tyvV0-1688938853.csv"
+  },
+  {
+   "id": "1-zc6tyvV0",
+   "ten": "1-zc6tyvV0",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1-zc6tyvV0.csv"
+  },
+  {
+   "id": "15NsG0ZIAP",
+   "ten": "15NsG0ZIAP",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/15NsG0ZIAP.csv"
+  },
+  {
+   "id": "1Aj--65GC4-0",
+   "ten": "1Aj--65GC4-0",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1Aj--65GC4-0.csv"
+  },
+  {
+   "id": "1BtmddGH0n-1880750644",
+   "ten": "1BtmddGH0n-1880750644",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1BtmddGH0n-1880750644.csv"
+  },
+  {
+   "id": "1F5IAhk9MB",
+   "ten": "1F5IAhk9MB",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1F5IAhk9MB.csv"
+  },
+  {
+   "id": "1Mb0g32TzY",
+   "ten": "1Mb0g32TzY",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1Mb0g32TzY.csv"
+  },
+  {
+   "id": "1Zjuh3sLg7-22460889",
+   "ten": "1Zjuh3sLg7-22460889",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1Zjuh3sLg7-22460889.csv"
+  },
+  {
+   "id": "1Zjuh3sLg7-807964650",
+   "ten": "1Zjuh3sLg7-807964650",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1Zjuh3sLg7-807964650.csv"
+  },
+  {
+   "id": "1f0JlYBxko",
+   "ten": "1f0JlYBxko",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1f0JlYBxko.csv"
+  },
+  {
+   "id": "1frB2FS7wl-1795372818",
+   "ten": "1frB2FS7wl-1795372818",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1frB2FS7wl-1795372818.csv"
+  },
+  {
+   "id": "1kmwul52J_-1994161652",
+   "ten": "1kmwul52J_-1994161652",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1kmwul52J_-1994161652.csv"
+  },
+  {
+   "id": "1pIi1mhCn3-1555680908",
+   "ten": "1pIi1mhCn3-1555680908",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1pIi1mhCn3-1555680908.csv"
+  },
+  {
+   "id": "1vAYShvabt",
+   "ten": "1vAYShvabt",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1vAYShvabt.csv"
+  },
+  {
+   "id": "1vwk04pGpO-1540877308",
+   "ten": "1vwk04pGpO-1540877308",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1vwk04pGpO-1540877308.csv"
+  },
+  {
+   "id": "1vz1xxhUJZ",
+   "ten": "1vz1xxhUJZ",
+   "dinh_dang": "csv",
+   "duong_dan": "bieu-mau/1vz1xxhUJZ.csv"
+  },
+  {
+   "id": "DANH-SACH",
+   "ten": "Biểu mẫu của bộ skill SEO MSC",
+   "dinh_dang": "md",
+   "duong_dan": "bieu-mau/DANH-SACH.md"
+  }
  ],
  "cam_nang": [
-  "cam-nang/bao-mat-van-hanh-website.md",
-  "cam-nang/bo-cuc-cac-trang.md",
-  "cam-nang/bo-cuc-trang-blog.md",
-  "cam-nang/bo-tieu-chuan-web-ban-hang-230-tieu-chi.md",
-  "cam-nang/cach-lam-html-ngu-nghia-technical-cho-ai.md",
-  "cam-nang/cau-truc-silo-topic-cluster-internal-link.md",
-  "cam-nang/checklist-onpage-trang-chu-page-post-ecom.md",
-  "cam-nang/chien-luoc-ai-entity.md",
-  "cam-nang/chuong-1-su-bien-mat-cua-10-lien-ket-xanh.md",
-  "cam-nang/chuong-2-hanh-vi-nguoi-dung-trong-ky-nguyen-ai.md",
-  "cam-nang/chuong-3-chien-luoc-aio.md",
-  "cam-nang/dien-giai-tieu-chuan-gio-hang.md",
-  "cam-nang/dien-giai-tieu-chuan-thanh-toan.md",
-  "cam-nang/dien-giai-tieu-chuan-tong-quan-web-ban-hang.md",
-  "cam-nang/dien-giai-tieu-chuan-trang-danh-muc.md",
-  "cam-nang/dien-giai-tieu-chuan-trang-san-pham.md",
-  "cam-nang/eeat-entity.md",
-  "cam-nang/geo-brand-mention-citation.md",
-  "cam-nang/huong-dan-offpage-link-building.md",
-  "cam-nang/huong-dan-technical-onsite.md",
-  "cam-nang/ky-thuat-viet-bai-cho-ai-7-phuong-phap.md",
-  "cam-nang/ky-thuat-viet-bai-chuan-seo.md",
-  "cam-nang/outline-content-quy-trinh-9-buoc.md",
-  "cam-nang/plugin-wordpress-khuyen-nghi.md",
-  "cam-nang/query-fan-out.md",
-  "cam-nang/schema-article.md",
-  "cam-nang/schema-local-business.md",
-  "cam-nang/schema-organization.md",
-  "cam-nang/schema-person.md",
-  "cam-nang/schema-product.md",
-  "cam-nang/schema-service.md",
-  "cam-nang/schema-tong-quan.md",
-  "cam-nang/seo-audit-content.md",
-  "cam-nang/seo-audit-offpage-audit-backlink.md",
-  "cam-nang/tieu-chuan-technical-onsite.md",
-  "cam-nang/trang-gioi-thieu-mo-hinh-7p.md",
-  "cam-nang/yeu-cau-tinh-nang-cms.md"
- ]
+  {
+   "id": "bao-mat-van-hanh-website",
+   "ten": "Bảo mật & vận hành website",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/bao-mat-van-hanh-website.md"
+  },
+  {
+   "id": "bo-cuc-cac-trang",
+   "ten": "Bố cục các trang",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/bo-cuc-cac-trang.md"
+  },
+  {
+   "id": "bo-cuc-trang-blog",
+   "ten": "Bố cục trang blog",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/bo-cuc-trang-blog.md"
+  },
+  {
+   "id": "bo-tieu-chuan-web-ban-hang-230-tieu-chi",
+   "ten": "Bộ tiêu chuẩn Web bán hàng (230 tiêu chí)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/bo-tieu-chuan-web-ban-hang-230-tieu-chi.md"
+  },
+  {
+   "id": "cach-lam-html-ngu-nghia-technical-cho-ai",
+   "ten": "Cách làm HTML ngữ nghĩa (Technical cho AI)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/cach-lam-html-ngu-nghia-technical-cho-ai.md"
+  },
+  {
+   "id": "cau-truc-silo-topic-cluster-internal-link",
+   "ten": "Cấu trúc Silo / Topic Cluster & Internal Link",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/cau-truc-silo-topic-cluster-internal-link.md"
+  },
+  {
+   "id": "checklist-onpage-trang-chu-page-post-ecom",
+   "ten": "Checklist Onpage (Trang chủ / Page - Post / Ecom)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/checklist-onpage-trang-chu-page-post-ecom.md"
+  },
+  {
+   "id": "chien-luoc-ai-entity",
+   "ten": "Chiến lược AI Entity",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/chien-luoc-ai-entity.md"
+  },
+  {
+   "id": "chuong-1-su-bien-mat-cua-10-lien-ket-xanh",
+   "ten": "Chương 1: Sự biến mất của 10 liên kết xanh",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/chuong-1-su-bien-mat-cua-10-lien-ket-xanh.md"
+  },
+  {
+   "id": "chuong-2-hanh-vi-nguoi-dung-trong-ky-nguyen-ai",
+   "ten": "Chương 2: Hành vi người dùng trong kỷ nguyên AI",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/chuong-2-hanh-vi-nguoi-dung-trong-ky-nguyen-ai.md"
+  },
+  {
+   "id": "chuong-3-chien-luoc-aio",
+   "ten": "Chương 3: Chiến lược AIO",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/chuong-3-chien-luoc-aio.md"
+  },
+  {
+   "id": "dien-giai-tieu-chuan-gio-hang",
+   "ten": "Diễn giải tiêu chuẩn: Giỏ hàng",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/dien-giai-tieu-chuan-gio-hang.md"
+  },
+  {
+   "id": "dien-giai-tieu-chuan-thanh-toan",
+   "ten": "Diễn giải tiêu chuẩn: Thanh toán",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/dien-giai-tieu-chuan-thanh-toan.md"
+  },
+  {
+   "id": "dien-giai-tieu-chuan-tong-quan-web-ban-hang",
+   "ten": "Diễn giải tiêu chuẩn: Tổng quan web bán hàng",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/dien-giai-tieu-chuan-tong-quan-web-ban-hang.md"
+  },
+  {
+   "id": "dien-giai-tieu-chuan-trang-danh-muc",
+   "ten": "Diễn giải tiêu chuẩn: Trang danh mục",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/dien-giai-tieu-chuan-trang-danh-muc.md"
+  },
+  {
+   "id": "dien-giai-tieu-chuan-trang-san-pham",
+   "ten": "Diễn giải tiêu chuẩn: Trang sản phẩm",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/dien-giai-tieu-chuan-trang-san-pham.md"
+  },
+  {
+   "id": "eeat-entity",
+   "ten": "EEAT Entity",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/eeat-entity.md"
+  },
+  {
+   "id": "geo-brand-mention-citation",
+   "ten": "GEO: Brand Mention & Citation",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/geo-brand-mention-citation.md"
+  },
+  {
+   "id": "huong-dan-offpage-link-building",
+   "ten": "Hướng dẫn Offpage & Link Building",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/huong-dan-offpage-link-building.md"
+  },
+  {
+   "id": "huong-dan-technical-onsite",
+   "ten": "Hướng dẫn Technical (Onsite)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/huong-dan-technical-onsite.md"
+  },
+  {
+   "id": "ky-thuat-viet-bai-cho-ai-7-phuong-phap",
+   "ten": "Kỹ thuật viết bài cho AI (7 phương pháp)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/ky-thuat-viet-bai-cho-ai-7-phuong-phap.md"
+  },
+  {
+   "id": "ky-thuat-viet-bai-chuan-seo",
+   "ten": "Kỹ thuật viết bài chuẩn SEO",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/ky-thuat-viet-bai-chuan-seo.md"
+  },
+  {
+   "id": "outline-content-quy-trinh-9-buoc",
+   "ten": "Outline Content (quy trình 9 bước)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/outline-content-quy-trinh-9-buoc.md"
+  },
+  {
+   "id": "plugin-wordpress-khuyen-nghi",
+   "ten": "Plugin WordPress khuyến nghị",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/plugin-wordpress-khuyen-nghi.md"
+  },
+  {
+   "id": "query-fan-out",
+   "ten": "Query Fan Out",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/query-fan-out.md"
+  },
+  {
+   "id": "schema-article",
+   "ten": "Schema Article",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/schema-article.md"
+  },
+  {
+   "id": "schema-local-business",
+   "ten": "Schema Local Business",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/schema-local-business.md"
+  },
+  {
+   "id": "schema-organization",
+   "ten": "Schema Organization",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/schema-organization.md"
+  },
+  {
+   "id": "schema-person",
+   "ten": "Schema Person",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/schema-person.md"
+  },
+  {
+   "id": "schema-product",
+   "ten": "Schema Product",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/schema-product.md"
+  },
+  {
+   "id": "schema-service",
+   "ten": "Schema Service",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/schema-service.md"
+  },
+  {
+   "id": "schema-tong-quan",
+   "ten": "Schema tổng quan",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/schema-tong-quan.md"
+  },
+  {
+   "id": "seo-audit-content",
+   "ten": "SEO Audit Content",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/seo-audit-content.md"
+  },
+  {
+   "id": "seo-audit-offpage-audit-backlink",
+   "ten": "SEO Audit Offpage (Audit Backlink)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/seo-audit-offpage-audit-backlink.md"
+  },
+  {
+   "id": "tieu-chuan-technical-onsite",
+   "ten": "Tiêu chuẩn Technical (Onsite)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/tieu-chuan-technical-onsite.md"
+  },
+  {
+   "id": "trang-gioi-thieu-mo-hinh-7p",
+   "ten": "Trang Giới thiệu (mô hình 7P)",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/trang-gioi-thieu-mo-hinh-7p.md"
+  },
+  {
+   "id": "yeu-cau-tinh-nang-cms",
+   "ten": "Yêu cầu tính năng CMS",
+   "dinh_dang": "md",
+   "duong_dan": "cam-nang/yeu-cau-tinh-nang-cms.md"
+  },
+  {
+   "id": "2-content",
+   "ten": "Nhóm Content — đối chiếu tài liệu Google",
+   "dinh_dang": "md",
+   "duong_dan": "bao-cao-google/2-content.md"
+  },
+  {
+   "id": "8-van-tu-nhien",
+   "ten": "Văn tự nhiên: đề xuất bổ sung cho nhóm skill Content",
+   "dinh_dang": "md",
+   "duong_dan": "bao-cao-google/8-van-tu-nhien.md"
+  }
+ ],
+ "template": [],
+ "brand_kit": null,
+ "dem": {
+  "agent": 8,
+  "skill": 46,
+  "tieu_chuan": 17,
+  "bieu_mau": 17,
+  "cam_nang": 39,
+  "template": 0
+ }
 }
