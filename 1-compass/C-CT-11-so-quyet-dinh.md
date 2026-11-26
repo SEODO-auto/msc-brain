@@ -1,9 +1,9 @@
 ---
 ma: C-CT-11
 ten: Sổ quyết định
-trang_thai: nhap
-duyet_boi: 
-ngay_duyet: 
+trang_thai: da-duyet
+duyet_boi: CEO (duyệt thẳng trên GitHub)
+ngay_duyet: 2026-11-27
 nguon: sheet «Thông tin MSC cần để setup» (15EYT4ugBQFY…), sheet «Kho tri thức_Ai Agent_Nextcom» (11U_U0X2vz8P…), Compass 26/11
 ngay_nap: 2026-11-27
 agent_doc: Không đưa cho agent

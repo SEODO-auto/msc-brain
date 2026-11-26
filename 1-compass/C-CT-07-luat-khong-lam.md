@@ -1,9 +1,9 @@
 ---
 ma: C-CT-07
 ten: Luật không làm
-trang_thai: nhap
-duyet_boi: 
-ngay_duyet: 
+trang_thai: da-duyet
+duyet_boi: CEO (duyệt thẳng trên GitHub)
+ngay_duyet: 2026-11-27
 nguon: sheet «Thông tin MSC cần để setup» (15EYT4ugBQFY…) dòng 11–12; Compass 26/11; mscclinic.vn (đọc 27/11/2026)
 ngay_nap: 2026-11-27
 agent_doc: Mọi agent

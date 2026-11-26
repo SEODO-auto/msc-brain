@@ -1,9 +1,9 @@
 ---
 ma: C-CT-12
 ten: Hồ sơ doanh nghiệp, liên hệ (NAP)
-trang_thai: nhap
-duyet_boi: 
-ngay_duyet: 
+trang_thai: da-duyet
+duyet_boi: CEO (duyệt thẳng trên GitHub)
+ngay_duyet: 2026-11-27
 nguon: mscclinic.vn (đọc 27/11/2026) › Liên hệ, Hướng dẫn thăm khám; sheet «Thông tin MSC cần để setup» (15EYT4ugBQFY…)
 ngay_nap: 2026-11-27
 agent_doc: Mọi agent

@@ -1,9 +1,9 @@
 ---
 ma: C-CT-10
 ten: Chuẩn chất lượng tối thiểu
-trang_thai: nhap
-duyet_boi: 
-ngay_duyet: 
+trang_thai: da-duyet
+duyet_boi: CEO (duyệt thẳng trên GitHub)
+ngay_duyet: 2026-11-27
 nguon: Bộ skill SEO MSC
 ngay_nap: 2026-11-27
 agent_doc: Mọi agent

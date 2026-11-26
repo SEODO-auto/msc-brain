@@ -1,9 +1,9 @@
 ---
 ma: C-CT-06
 ten: Dịch vụ và khung giá
-trang_thai: nhap
-duyet_boi: 
-ngay_duyet: 
+trang_thai: da-duyet
+duyet_boi: CEO (duyệt thẳng trên GitHub)
+ngay_duyet: 2026-11-27
 nguon: sheet «Kho tri thức_Ai Agent_Nextcom» (11U_U0X2vz8P…), tab 1, 2, 3; mscclinic.vn (đọc 27/11/2026)
 ngay_nap: 2026-11-27
 agent_doc: Agent nhận danh mục và khoảng giá; giá tiêm, thủ thuật chỉ báo khoảng

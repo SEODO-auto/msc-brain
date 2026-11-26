@@ -1,9 +1,9 @@
 ---
 ma: C-CT-04
 ten: Mục tiêu quý từng team
-trang_thai: nhap
-duyet_boi: 
-ngay_duyet: 
+trang_thai: da-duyet
+duyet_boi: CEO (duyệt thẳng trên GitHub)
+ngay_duyet: 2026-11-27
 nguon: Compass trên msc.momd.vn, nạp 26/11/2026
 ngay_nap: 2026-11-27
 agent_doc: Agent nhận dòng của team mình
