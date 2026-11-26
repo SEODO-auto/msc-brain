@@ -45,18 +45,26 @@ Agent: chưa có số thì ghi «chưa có mục tiêu ở Compass», không t�
 
 ## C-CT-08 · Bộ số được nói ra ngoài
 
-GS.TS Thái Hồng Quang, Nội tiết – Đái tháo đường | hơn 40 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-PGS.TS.BSCKII Đỗ Tuấn Anh, Truyền nhiễm – Gan – Chuyển hoá | hơn 35 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-TS.BS.TTƯT Hữu Thị Chung, Nội Cơ xương khớp | 30 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-BSCKII Trần Trọng Thắng, Cơ xương khớp – Chấn thương chỉnh hình – PHCN, Giám đốc chuyên môn PKĐK MSC | hơn 30 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-BSCKII Lê Trí Hải, Hồi sức cấp cứu – Nội tổng hợp | 30 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-TS.BS Trần Nam Chung, Nội Cơ xương khớp | hơn 20 năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-ThS.BS Nguyễn Trần Trung, Cơ xương khớp | chưa có số năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-BSCKII Nguyễn Đức Hiếu, Nội Cơ xương khớp | chưa có số năm. | Hồ sơ bác sĩ mscclinic.vn; MSC gửi 19–23/11 | 26/11/2026
-PGS.TS.BS Nguyễn Đặng Dũng, cố vấn bộ môn Miễn dịch | 35 năm nghiên cứu miễn dịch. | Trang chuyên gia mescells.com; MSC gửi 19–23/11 | 26/11/2026
-ThS Phạm Anh Thuỳ Dương, Viện phó | gần 20 năm nghiên cứu miễn dịch, sinh học phân tử. | Trang chuyên gia mescells.com; MSC gửi 19–23/11 | 26/11/2026
-PGS.TS.BS Nguyễn Thanh Bình, cố vấn chuyên môn; ThS Nguyễn Hải Nam, Viện trưởng | không có số năm. | Trang chuyên gia mescells.com; MSC gửi 19–23/11 | 26/11/2026
-Địa chỉ | 204 Nguyễn Tuân, Thanh…
+Chỉ dùng số dưới đây khi nói ra ngoài. Số không có ở đây (số năm hoạt động, số ca, tỉ lệ thành công, số khách, số bác sĩ) thì không nêu. |  |  | 
+Nguồn: hồ sơ bác sĩ trên mscclinic.vn và mescells.com, MSC gửi 19–23/11. |  |  | 
+Bác sĩ MSC Clinic (học vị — số năm kinh nghiệm như trên website): |  |  | 
+GS.TS Thái Hồng Quang, Nội tiết – Đái tháo đường | hơn 40 năm. |  | 
+PGS.TS.BSCKII Đỗ Tuấn Anh, Truyền nhiễm – Gan – Chuyển hoá | hơn 35 năm. |  | 
+TS.BS.TTƯT Hữu Thị Chung, Nội Cơ xương khớp | 30 năm. |  | 
+BSCKII Trần Trọng Thắng, Cơ xương khớp – Chấn thương chỉnh hình – PHCN, Giám đốc chuyên môn PKĐK MSC: hơn 30 năm. |  |  | 
+BSCKII Lê Trí Hải, Hồi sức cấp cứu – Nội tổng hợp | 30 năm. |  | 
+TS.BS Trần Nam Chung, Nội Cơ xương khớp | hơn 20 năm. |  | 
+ThS.BS Nguyễn Trần Trung, Cơ xương khớp | chưa có số năm. |  | 
+BSCKII Nguyễn Đức Hiếu, Nội Cơ xương khớp | chưa có số năm. |  | 
+Chuyên gia Mescells: |  |  | 
+PGS.TS.BS Nguyễn Đặng Dũng, cố vấn bộ môn Miễn dịch | 35 năm nghiên cứu miễn dịch. |  | 
+ThS Phạm Anh Thuỳ Dương, Viện phó | gần 20 năm nghiên cứu miễn dịch, sinh học phân tử. |  | 
+PGS.TS.BS Nguyễn Thanh Bình, cố vấn chuyên môn; ThS Nguyễn Hải Nam, Viện trưởng | không có số năm. |  | 
+Thông tin cố định: |  |  | 
+Địa chỉ | 204 Nguyễn Tuân, Thanh Xuân, Hà Nội. |  | 
+TS.BS.TTƯT Hữu Thị Chung khám thứ 5 hằng tuần tại 204 Nguyễn Tuân. |  |  | 
+PRP-GF | PRP bổ sung hơn 30 yếu tố tăng trưởng nội sinh (theo danh mục MSC). |  | 
+Liệu trình HA | Synolis 40/80 và Artox 2% 3 mũi/liệu…
 
 ## C-CT-09 · Brand Kit, Brand Guideline
 
