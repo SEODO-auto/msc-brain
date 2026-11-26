@@ -68,8 +68,6 @@ Liệu trình HA | Synolis 40/80 và Artox 2% 3 mũi/liệu…
 
 ## C-CT-09 · Brand Kit, Brand Guideline
 
-**Kho gốc trên GitHub:** SEODO-auto/msc-brain/1-compass/kem/brand-kit/README.md @ fc099cb
-
 **Giọng văn tóm tắt:** Tên gọi đúng:; - MSC Clinic = Phòng khám Đa khoa MSC. Website mscclinic.vn. Khám và điều trị: cơ xương khớp, phục hồi chức năng, nội khoa (gan, đái tháo đường), tầm soát sức khoẻ chuyên sâu, tiêm nội khớp.; - Mescells = hệ thống Viện Nghiên cứu Ứng dụng Công nghệ Tế bào Mescells, Ngân hàng Mô Mescells, Trung tâm Đào tạo Mescells. Website mescells.com. KHÔNG phải đơn vị bán dịch vụ, sản phẩm. Viết về nghiên cứu, hợp tác, ngân hàng mô, đào tạo CME. Không viết như quảng cáo dịch vụ.; - Không trộn hai thương hiệu trong một bài nếu không cần; khi nhắc cả hai thì nói rõ vai trò từng bên.; ; Cách xưng hô theo kênh:; - Kênh thương hiệu (website, fanpage MSC Clinic, Mescells): xưng tên thương hiệu (MSC Clinic / Mescells) – gọi «khách hàng». Hạn chế từ Hán Việt «bệnh nhân», «người bệnh» trên kênh này.; - Bài kể chuyện: gọi theo giới tính, độ tuổi (anh, chị, cô, chú, bác), đổi theo bối cảnh.; - Fanpage cá nhân bác sĩ: xưng «Bác sĩ» – gọi «anh/chị». Bài nêu quan điểm cá nhân có thể xưng «tôi».; - Trả lời tin nhắn: xưng «em» – gọi «anh/chị», «bác» theo tuổi khách, mở bằng «Dạ».; - Báo chí, truyền thông: dùng tên thương hiệu.; - Chuyên gia: luôn ghi Chức danh + tên, vd «TS.BS.TTƯT Hữu Thị Chung…
 
 ## C-CT-10 · Chuẩn chất lượng tối thiểu
