@@ -19,5 +19,5 @@ agent_doc: Mọi agent
 
 ## Thư mục tiêu chuẩn
 
-- SEODO-auto/msc-brain/3-knowledge/skill-seo/tieu-chuan/ @ fc099cb
+SEODO-auto/msc-brain/3-knowledge/skill-seo/tieu-chuan/ @ fc099cb
 

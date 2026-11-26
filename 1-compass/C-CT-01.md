@@ -29,6 +29,6 @@ Website viết nguyên văn «hàng đầu tại Việt Nam», «hiệu quả t�
 
 ## Trang nguồn
 
-- SEODO-auto/msc-brain/3-knowledge/tai-lieu/website-mscclinic/ve-chung-toi.md @ fc099cb
-- SEODO-auto/msc-brain/3-knowledge/tai-lieu/website-mscclinic/lien-he.md @ fc099cb
+SEODO-auto/msc-brain/3-knowledge/tai-lieu/website-mscclinic/ve-chung-toi.md @ fc099cb
+SEODO-auto/msc-brain/3-knowledge/tai-lieu/website-mscclinic/lien-he.md @ fc099cb
 

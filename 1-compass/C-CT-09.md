@@ -53,5 +53,5 @@ Bài mẫu chuẩn giọng: MSC chưa gửi 5–10 bài mẫu; tạm dùng kịc
 
 ## Kho gốc trên GitHub
 
-- SEODO-auto/msc-brain/1-compass/kem/brand-kit/README.md @ fc099cb
+SEODO-auto/msc-brain/1-compass/kem/brand-kit/README.md @ fc099cb
 

@@ -64,7 +64,7 @@ Lưu ý:
 
 ## Tệp gốc trên GitHub
 
-- SEODO-auto/msc-brain/1-compass/kem/mo-ta-dich-vu.md @ fc099cb
-- SEODO-auto/msc-brain/1-compass/kem/danh-muc-dich-vu.md @ fc099cb
-- SEODO-auto/msc-brain/1-compass/kem/bang-gia.md @ fc099cb
+SEODO-auto/msc-brain/1-compass/kem/mo-ta-dich-vu.md @ fc099cb
+SEODO-auto/msc-brain/1-compass/kem/danh-muc-dich-vu.md @ fc099cb
+SEODO-auto/msc-brain/1-compass/kem/bang-gia.md @ fc099cb
 

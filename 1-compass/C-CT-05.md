@@ -84,5 +84,5 @@ MESCELLS (không bán dịch vụ, nội dung chỉ để giới thiệu và k�
 
 ## Tệp gốc trên GitHub
 
-- SEODO-auto/msc-brain/1-compass/kem/chan-dung-khach.md @ fc099cb
+SEODO-auto/msc-brain/1-compass/kem/chan-dung-khach.md @ fc099cb
 
