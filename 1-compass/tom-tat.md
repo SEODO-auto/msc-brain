@@ -24,9 +24,12 @@ An toàn, không xâm lấn, chăm sóc tận tâm | Ưu tiên phương pháp b�
 
 ## C-CT-04 · Mục tiêu quý từng team
 
-Team SEO | Chưa chốt | Số bài SEO đăng / tháng; lượt nhấp tự nhiên GSC | Chưa chốt
-Team Social / Fanpage | Chưa chốt | Số tin nhắn mới | Chưa chốt
-Team Telesale / CSKH | Chưa chốt | Tỉ lệ tin nhắn thành lịch hẹn | Chưa chốt
+CHƯA CHỐT. Quản lý Marketing MSC điền, mỗi team một dòng: chỉ số — mục tiêu — hạn. |  |  | 
+Gợi ý khung (không phải số đã duyệt): |  |  | 
+Team SEO | số bài SEO đăng / tháng | … | …
+Team Social / Fanpage | số tin nhắn mới | … | …
+Team Telesale / CSKH | tỉ lệ tin nhắn thành lịch hẹn | … | …
+Agent: chưa có số thì ghi «chưa có mục tiêu ở Compass», không tự đặt. |  |  | 
 
 ## C-CT-05 · Khách hàng mục tiêu
 
