@@ -86,15 +86,12 @@ Mọi team | Câu có chuyên môn y khoa | Bác sĩ chuyên môn (chờ gán ng
 
 ## C-CT-12 · Hồ sơ để AI hiểu công ty
 
-Tên giao dịch | MSC International Clinic (MSC Clinic) · Phòng khám Đa khoa MSC
-Thuộc | Hệ thống Y tế Y học tái tạo và Trị liệu tế bào Mescells
-Cơ sở Hà Nội | TT20-21-22, 204 Nguyễn Tuân, Phường Thanh Xuân, Thành phố Hà Nội
-Cơ sở Quảng Ninh | A12-01 KĐT Monbay, Phường Hạ Long, Tỉnh Quảng Ninh
-Hotline | 0975 576 376
-Email | info@mscclinic.vn
-Website | https://mscclinic.vn/
-Giờ mở cửa | 08:00–17:00, thứ Hai đến thứ Bảy
-Nhóm dịch vụ | Cơ xương khớp; Nội khoa (gan, đái tháo đường); Tầm soát sức khoẻ chuyên sâu; Tiêm nội cơ xương khớp (xem C-CT-06)
-Quy trình thăm khám | Lễ tân → tư vấn tiền sử → bác sĩ khám, chỉ định cận lâm sàng → siêu âm, X-quang, xét nghiệm → nhận kết quả → thanh toán → điều trị (nếu có)
-Mescells | https://mescells.com/ · Viện Nghiên cứu Ứng dụng Công nghệ Tế bào, Ngân hàng Mô, Trung tâm Đào tạo; không bán dịch vụ
-Tên pháp nhân, mã số thuế, số giấy phép | Chờ MSC gửi
+Tên thương hiệu | MSC Clinic
+Loại website | Dịch vụ
+Lĩnh vực / ngành | Phòng khám đa khoa quốc tế — cơ xương khớp, nội khoa, phục hồi chức năng, tầm soát sức khoẻ
+Sản phẩm / dịch vụ chính | Cơ xương khớp: thoái hoá khớp, thoát vị đĩa đệm, viêm gân, thoái hoá cột sống, viêm khớp cùng chậu, hoại tử vô khuẩn chỏm xương đùi, chấn thương thể thao; Hồi phục sau phẫu thuật cơ xương khớp; phục hồi chức năng toàn diện (Rehab-MSC Therapy); Nội khoa: đái tháo đường, mỡ máu, tăng huyết áp, thần kinh cơ, tự miễn, phục hồi sau đột quỵ; Tầm soát sức khoẻ toàn diện: khám sức khoẻ tổng quát chuyên sâu
+Khu vực phục vụ | Hà Nội
+Tên doanh nghiệp (NAP) | Phòng khám đa khoa MSC (MSC International Clinic) — thuộc Hệ thống y tế Mescells
+Địa chỉ (NAP) | TT20-21-22, số 204 Nguyễn Tuân, phường Thanh Xuân, Hà Nội
+Số điện thoại (NAP) | 0975 576 376
+Nền tảng website | WordPress
