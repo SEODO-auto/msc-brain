@@ -1,6 +1,6 @@
 {
  "khuon": "seodo-danh-muc/1",
- "kho": "SEODO-auto/msc-seo-skills",
+ "kho": "SEODO-auto/msc-brain",
  "nhanh": "main",
  "dua_tren_commit": "0707e34c29fd0fc0971e8f9e4e55cb97b7733c43",
  "tao_luc": "2026-11-26T15:21:32+00:00",
@@ -1183,5 +1183,6 @@
   "bieu_mau": 17,
   "cam_nang": 39,
   "template": 0
- }
+ },
+ "thu_muc": "3-knowledge/skill-seo"
 }
