@@ -3,9 +3,9 @@ ma: C-CT-09
 ten: Brand Kit, giọng thương hiệu
 trang_thai: da-duyet
 duyet_boi: CEO (duyệt thẳng trên GitHub)
-ngay_duyet: 2026-11-27
+ngay_duyet: 2026-11-26
 nguon: sheet «Thông tin MSC cần để setup» (15EYT4ugBQFY…) dòng 10, 12; Compass 26/11
-ngay_nap: 2026-11-27
+ngay_nap: 2026-11-26
 agent_doc: Mọi agent
 ---
 

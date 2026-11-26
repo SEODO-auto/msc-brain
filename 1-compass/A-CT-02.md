@@ -3,9 +3,9 @@ ma: A-CT-02
 ten: Người duyệt đầu ra từng team
 trang_thai: da-duyet
 duyet_boi: CEO (duyệt thẳng trên GitHub)
-ngay_duyet: 2026-11-27
+ngay_duyet: 2026-11-26
 nguon: Luồng 05 và sheet Agent & Workflow
-ngay_nap: 2026-11-27
+ngay_nap: 2026-11-26
 agent_doc: Mọi agent
 ---
 

@@ -3,11 +3,32 @@ ma: C-CT-06
 ten: Dịch vụ và khung giá
 trang_thai: da-duyet
 duyet_boi: CEO (duyệt thẳng trên GitHub)
-ngay_duyet: 2026-11-27
-nguon: sheet «Kho tri thức_Ai Agent_Nextcom» (11U_U0X2vz8P…), tab 1, 2, 3; mscclinic.vn (đọc 27/11/2026)
-ngay_nap: 2026-11-27
+ngay_duyet: 2026-11-26
+nguon: sheet «Kho tri thức_Ai Agent_Nextcom» (11U_U0X2vz8P…), tab 1, 2, 3; mscclinic.vn (đọc 26/11/2026)
+ngay_nap: 2026-11-26
 agent_doc: Agent nhận danh mục và khoảng giá; giá tiêm, thủ thuật chỉ báo khoảng
 ---
+
+## Dịch vụ và giá
+
+| Dịch vụ | Gói, liệu trình | Giá được nói ra ngoài |
+|---|---|---|
+| Khám chuyên sâu cơ xương khớp | 1 buổi | 500.000đ/buổi |
+| Khám nội tổng quát | 1 buổi | 500.000đ/buổi |
+| Khám bệnh lý gan mật | 1 buổi | 500.000đ/buổi |
+| Siêu âm khớp | 1 vị trí | 250.000đ/vị trí |
+| Siêu âm đàn hồi mô gan | 1 lần | 300.000đ |
+| X-quang | 1 vị trí | 250.000–350.000đ/vị trí |
+| Phục hồi chức năng công nghệ cao | 1 buổi, 1 vị trí / nhiều vị trí | 600.000đ / 1.200.000đ |
+| Phục hồi chức năng công nghệ cao | Combo 10 buổi / 25 buổi | 5.000.000đ / 10.000.000đ |
+| Tiêm nội khớp, thủ thuật (PRP, PRP-GF, HA, Collagen, chống viêm, nong khớp vai, phá dính) | Theo chỉ định bác sĩ, loại kit | Không nêu giá niêm yết. Chỉ ghi khoảng «từ … đến …», tuỳ loại kit; mời đến khám. Không đăng giá lên mạng xã hội |
+| Tầm soát sức khoẻ chuyên sâu | Theo gói | Chưa có giá MSC gửi: không nêu |
+| Mescells | Không bán dịch vụ | Không có giá |
+
+## Mô tả dịch vụ, bảng giá
+
+- Mô tả dịch vụ: [kem/mo-ta-dich-vu.md](kem/mo-ta-dich-vu.md) · Danh mục: [kem/danh-muc-dich-vu.md](kem/danh-muc-dich-vu.md)
+- Bảng giá đầy đủ (chỉ quản lý xem): [kem/bang-gia.md](kem/bang-gia.md)
 
 ## Bốn nhóm dịch vụ (MSC gửi)
 

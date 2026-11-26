@@ -1,6 +1,6 @@
 # Tóm tắt La bàn MSC Clinic
 
-> Agent nạp tệp này đầu tiên. 13 mục đã duyệt ngày 27/11/2026 (CEO duyệt thẳng trên GitHub). Chi tiết ở từng tệp C-CT-xx.
+> Agent nạp tệp này đầu tiên. 13 mục đã duyệt ngày 26/11/2026 (CEO duyệt thẳng trên GitHub). Chi tiết ở từng tệp C-CT-xx.
 
 **Là ai (C-CT-01, C-CT-12).** MSC International Clinic (MSC Clinic, Phòng khám Đa khoa MSC), thuộc Hệ thống Y tế Y học tái tạo và Trị liệu tế bào Mescells. Đơn vị y tế cao cấp theo tiêu chuẩn Nhật Bản, ứng dụng y học tái tạo trong Cơ Xương Khớp và Nội khoa. 2 cơ sở: Hà Nội (TT20-21-22, 204 Nguyễn Tuân, Phường Thanh Xuân) và Quảng Ninh (A12-01 KĐT Monbay, Phường Hạ Long). Hotline 0975 576 376 · info@mscclinic.vn · 08:00–17:00 thứ Hai đến thứ Bảy. Mescells là viện nghiên cứu, ngân hàng mô, trung tâm đào tạo: không bán dịch vụ.
 

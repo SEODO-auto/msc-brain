@@ -3,9 +3,9 @@ ma: C-CT-02
 ten: Giá trị cốt lõi, văn hoá
 trang_thai: da-duyet
 duyet_boi: CEO (duyệt thẳng trên GitHub)
-ngay_duyet: 2026-11-27
-nguon: mscclinic.vn (đọc 27/11/2026) › Về chúng tôi, Liên hệ
-ngay_nap: 2026-11-27
+ngay_duyet: 2026-11-26
+nguon: mscclinic.vn (đọc 26/11/2026) › Về chúng tôi, Liên hệ
+ngay_nap: 2026-11-26
 agent_doc: Mọi agent
 ---
 

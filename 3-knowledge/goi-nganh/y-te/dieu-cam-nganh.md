@@ -91,7 +91,7 @@ Căn cứ:
 ## Luật riêng MSC và tiêu chuẩn
 
 - Tiêu chuẩn ngành: [3-knowledge/skill-seo/tieu-chuan/y-te.md](../../skill-seo/tieu-chuan/y-te.md) (YT-01 → YT-05).
-- Luật riêng MSC: [1-compass/C-CT-07-luat-khong-lam.md](../../../1-compass/C-CT-07-luat-khong-lam.md).
+- Luật riêng MSC: [1-compass/C-CT-07.md](../../../1-compass/C-CT-07.md).
 - Quy tắc viết, máy soi văn: [skill-seo/nganh/y-te/quy-tac-viet.md](../../skill-seo/nganh/y-te/quy-tac-viet.md), [ho-so-cong-ty.md](../../skill-seo/nganh/y-te/ho-so-cong-ty.md).
 
 <!-- Nạp 26/11/2026 từ goi-nganh.md -->
