@@ -1,0 +1,118 @@
+STT,Done,Task công việc,Tiêu chuẩn,Quy chuẩn/Hướng dẫn
+I. Social Entity ,,,,
+1,FALSE,Brief thông tin để đăng ký social,"Fullname: Brand ([Brand])
+Hoặc 2. Từ khoá + Brand (nếu trang chủ được SEO cho từ khoá nào đó: [Từ khoá] [Brand])",
+2,FALSE,,"Mô tả chứa một đoạn (90-110 chữ copy trong trang, thường là giới thiệu dưới footer) (được sử dụng cho các social và hub social, số lượng 25-40 cái)
+Địa chỉ: địa chỉ trên website (lấy dưới footer) và  Google Maps.
+SDT: Lấy sdt khai báo trên website (lấy dưới footer) và  Google Maps.
+Link website: Website mình SEO
+Email: Lấy email khai báo trên website (lấy dưới footer) và  Google Maps.",Form điền thông tin Brand và Author Social: Social Building
+3,FALSE,,Có link về website (có ít social không có gán link về web),
+4,FALSE,,"Logo phải được định vị đầy đủ trước (sử dụng Geo Setter để định vị)
+Logo hình ảnh thương hiệu có kích thước chung là 500×500 (đầy đủ các file ảnh bao gồm jpg, png, pdf)",
+5,FALSE,,"Quy chuẩn của ảnh định vị:
+Title: chứa keyword
+Subject: chứa keyword
+Tag: add hết các keywords nhóm đó vào
+Rating: 5 sao
+Comment: Từ khóa + Brand
+Author: Brand",
+6,FALSE,,"Background: Hình ảnh có kích thước 1200×800, định dạng jpg.
+Sử dụng Geo Setter để định vị",
+7,FALSE,Số lượng Social,> 200,
+8,FALSE,Đồng nhất thông tin thương hiệu,"Đồng nhất Tên thương hiệu, mô tả, địa chỉ website, địa chỉ công ty, số điện thoại, logo và hình ảnh đại diện.
+(Các social chính là chung mô tả, còn các social phụ khác đổi mô tả cho dễ index)",
+9,FALSE,Các mạng xã hội có liên kết chéo với nhau," Mối Social liên kết với social khác qua (ưu tiên Hub Social):
+ - Edit Profile
+ - Share profile cho nhau (nếu social cho phép share như twitter,...)
+ - Giống với Demo
+Hub Social: Social Building",
+10,FALSE,Đảm bảo tỷ lệ index,> 80% link social enity được index,
+II. Google Map,,,,
+1,FALSE,Điều kiện để đăng ký Google My Business,"- Doanh nghiệp có giấy phép kinh doanh
+- Doanh nghiệp có bảng hiệu gắn liền với vị trí đăng ký",
+2,FALSE,Thông tin về Doanh Nghiệp,"Tên map: Brand hoặc Từ khoá + Brand (từ khoá ứng với trang chủ website)
+Địa điểm, SDT, Website lấy trong website (lấy trong footer, page giới thiệu)
+Đoạn mô tả ngắn: lấy trong website (lấy trong footer, page giới thiệu)",
+3,FALSE,Hình ảnh,"Đăng tải các hình ảnh:
+1/ Kích thước ảnh bìa: 1280 x 720 pixel, với tỷ lệ khung hình 16:9.
+2/ Kích thước logo: 750 x 750 pixel.
+3/ Ảnh bên ngoài
+4/ Ảnh nội thất
+5/ Ảnh sản phẩm
+6/ Ảnh tại nơi làm việc
+
+Tiêu chuẩn:
+1/ Định dạng JPG hoặc PNG.
+2/ Kích thước khuyến nghị là từ 10 KB đến 5 MB.
+3/ Được gắn GEOTAG
+4/ Số lượng 10-20 ảnh",
+4,FALSE,Gắn Links Social Media,Có gắn link về các social của Doanh Nghiệp,
+5,FALSE,Google Search Console,Đảm bảo rằng URL doanh nghiệp được liệt kê trong Google My Business đã được xác minh trong Google Search Console ( Cùng EMAIL),
+6,FALSE,Thêm URL Đặt Hẹn,Đảm bảo có gắn link đặt hẹn về trang liên hệ hoặc trang đặt lịch hẹn trực tiếp của doanh nghiệp,
+7,FALSE,Thông tin cập nhật,"Đăng 2-3 bài về tin tức, ưu đãi, khuyễn mãi mới nhất của doanh nghiệp",
+8,FALSE,Đánh giá từ khách hàng,Có trên 10 đánh giá tốt (5 sao) từ khách hàng,
+9,FALSE,Danh mục Sản phẩm/ Dịch vụ,"Đưa các danh mục sản phẩm chính lên Google My Business, mỗi danh mục >= 5 Sản phẩm",
+10,FALSE,Sản phẩm,"Đầy đủ các trường:
+1/ Tên
+2/ Danh mục
+3/ Giá
+4/ Hình ảnh
+5/ Mô tả
+6/ URL sản phẩm",
+11,FALSE,Video,Có video giới thiệu về doanh nghiệp,
+12,FALSE,Gắn link Google My Business trên website,Gắn link hoặc nhúng Map ở footer của website,
+III. Báo PR,,,,
+1,FALSE,Từ khóa,"Sử dụng các từ khóa dễ, từ khóa ngách, ưu tiên các key ""Từ khóa chính + local""",
+2,FALSE,Tiêu đề,Phải chứa thương hiệu của doanh nghiệp,
+3,FALSE,Nội dung,Đảm bảo các yếu tố chuẩn SEO,
+4,FALSE,Thương hiệu,"Chứa thông tin của doanh nghiệp: thông tin cơ bản, sứ mệnh, tầm nhìn, lịch sử phát triển, đội ngũ,...",
+5,FALSE,Tác giả,Chứ trích dẫn của Tác giả,
+6,FALSE,NAP,"Có thông tin NAP cuối bài:
+- Tên
+- Số điện thoại liên hệ
+- Website
+- Mô tả ((lấy dưới footer) và  Google Maps.",
+7,FALSE,Liên kết,Đặt liên kết trỏ về website ( Ưu tiên Dofollow),
+8,FALSE,Anchor,Sử dụng anchor là các từ khóa cạnh tranh ( có voulume cao) của bài SEO,
+9,FALSE,Đảm bảo tỷ lệ index,100% URL bài viết được index,
+IV. Podcast (Làm cho author),,,,
+1,FALSE,Kênh podcast,Mỗi bộ podcast dùng Mail và tạo kênh riêng (không sử dụng chung giữa các dự án),
+2,FALSE,Domain,Số lượng Domain > 120 và DR > 30,
+3,FALSE,Nội dung,Tiêu đề có chưa tên tác giả,
+4,FALSE,,"Có chứa thông tin của doanh nghiệp: Tên, thông tin công ty, mô tả,...",
+5,FALSE,,"Có chứa thông tin của Tác giả: Tên, hồ sơ, tiểu sử, nội dung tác giả chia sẻ,...",
+6,FALSE,,"Mỗi bài nội dung riêng biệt, 5 podcast đổi nội dung 1 lần",
+7,FALSE,URL đích,Link về trang chủ,
+8,FALSE,,Link về bài SEO,
+9,FALSE,,Link về trang tác giả,
+10,FALSE,,"Link về social, báo chí",
+11,FALSE,Đảm bảo tỷ lệ index,>80% URL bài viết được index,
+V. Text Link ,,,,
+1,FALSE,Thời gian,Sau 3-5 tháng đối với domain mới,
+3,FALSE,Domain,"Đã có triển khai link social, báo PR cho website",
+2,FALSE,URL đích,Có traffic > 10 trong 3 tháng hoặc từ khóa chính đang ở trang 2 ( Vloume > 200),
+4,FALSE,Số lượng,Theo mức độ ưu tiên trang chủ > Danh mục cấp 1 > Danh mục Cấp 2 > Sản phẩm/Blog,
+5,FALSE,Anchor,Tối bài viết đặt tối thiểu 5 anchor khác nhau mỗi anchor tối thiểu 2 link,
+6,FALSE,Đảm bảo tỷ lệ index,>80% URL bài viết được index,
+VI. Share social,,,,
+1,FALSE,Domain,DR > 30,
+2,FALSE,Nội dung,"1/ Nội dung tối thiểu 300 ký tự, có chứa từ khóa chính:
+2/ Bao gồm 3-4 hashtag
+- 1 Hashtag key chính
+- 1 Hashtag brand
+- 2 Hashtag ngành""
+3/ Đổi mô tả khác nhau giữa các bài - Sử dụng ChatPGT",
+3,FALSE,Đảm bảo tỷ lệ index,>50% URL bài viết được index,
+VII. Forum,,,,
+1,FALSE,Domain,"DR > 30, traffic > 10.000",
+2,FALSE,Link đích,"Đa dạng link đích: bài SEO, bài bổ trợ, báo PR, Social",
+3,FALSE,Anchor,"Sử dụng Anchor Text: Title, Link Trần, Key phụ, Key ngách",
+4,FALSE,Nội dung,"Unique> 80%, sử dụng chatGPT để xáo nội dung",
+5,FALSE,Đảm bảo tỷ lệ index,>80% URL bài viết được index,
+VIII. Trafic USer,,,,
+1,FALSE,Từ khóa,"Từ khoá chính: Nằm ở trong TOP 20, nhận đúng link
+Từ khoá Brand: Khi nằm ngoài TOP 20 hoặc NA",
+2,FALSE,Số lượng,Số lượng chạy ban đầu mỗi tháng là 5%*volume  ( ngày thì chia 30) => Tăng dần đều theo vị trí Max là 30%*Voulume/Tháng,
+3,FALSE,Chất lượng,"Chạy user thật dưới dạng làm nhiệm vụ, dowload. 
+Không chạy bằng tool hay gắn nút button",

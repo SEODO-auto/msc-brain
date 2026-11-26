@@ -1,0 +1,43 @@
+"CẤU TRÚC CONTENT
+(gắn ảnh cấu trúc content ở đây)",,,,,Tầng,Nhóm,Nguyên tắc
+,,,,,Danh mục cấp 1,[Tên nhóm],"- 1 link anchor text về chính nó
+- 1 link anchor text về trang chủ
+- 2 link anchor text về trang danh mục cấp 2
+- 2 link anchor text về trang danh mục cấp 3
+- 2 link Full Title ở cuối bài về các bài blog bổ trợ (Gợi ý nhóm bài :....)"
+,,,,,Danh mục cấp 2,[Tên nhóm],"- 1 link anchor text về chính nó
+- 1 link anchor text về trang chủ
+- 1 link anchor text về trang danh mục cấp 1
+- 3 link anchor text về trang sản phẩm con cùng nhóm
+- 1 link Full Title giữa bài ngang về danh mục [Tên danh mục phù hợp]
+- 2 link Full Title ở cuối bài về các bài blog bổ trợ (Gợi ý nhóm bài :....)"
+,,,,,,[Tên nhóm],"- 1 link anchor text về chính nó
+- 1 link anchor text về trang chủ
+- 1 link anchor text về trang danh mục cấp 1
+- 2 link anchor text về trang danh mục cấp 3 cùng nhóm
+- 4 link anchor text về trang sản phẩm con cùng nhóm
+- 1 link Full Title giữa bài ngang về danh mục  [Tên danh mục phù hợp]
+- 2 link Full Title ở cuối bài về các bài blog bổ trợ (Gợi ý nhóm bài :....)"
+,,,,,Danh mục cấp 3,[Tên nhóm],"- 1 link anchor text về chính nó
+- 1 link anchor text về trang chủ
+- 1 link anchor text về trang danh mục cấp 2 cùng nhóm
+- 1 link anchor text về trang danh mục cấp 3  [Tên danh mục phù hợp]
+- 2 link anchor text về trang sản phẩm con cùng nhóm
+- 2 link Full Title ở cuối bài về các bài blog bổ trợ  (Gợi ý nhóm bài :....)"
+,,,,,,[Tên nhóm],"- 1 link anchor text về chính nó
+- 1 link anchor text về trang chủ
+- 1 link anchor text về trang danh mục cấp 2 cùng nhóm
+- 1 link anchor text về trang danh mục cấp 3  [Tên danh mục phù hợp]
+- 2 link anchor text về trang sản phẩm con cùng nhóm
+- 2 link Full Title ở cuối bài về các bài blog bổ trợ  (Gợi ý nhóm bài :....)"
+,,,,,Sản phẩm/Dịch vụ con,[Tên nhóm],"- 1 link anchor text về chính nó
+- 1 link anchor text về trang chủ
+- 1 link anchor text về trang danh mục cấp 3 cùng nhóm, nếu không có danh mục cấp 3 thì trỏ đến danh mục cấp 2 cùng nhóm 
+- 2 link anchor text ở giữa bài về các bài blog bổ trợ  (Gợi ý nhóm bài :....)
+- 2 link Full Title cuối bài về các bài blog bổ trợ kiến thức khác"
+,,,,,Blog bổ trợ,[Tên nhóm],"- 1 link anchor text về chính nó
+- 1 link anchor text về trang chủ
+- 1 link anchor text về trang danh mục cấp 1
+- 1-2 link anchor text về trang danh mục cấp 2 phù hợp
+- 2 link anchor text về trang sản phẩm con
+- 2 link Full Title ở cuối bài về các bài blog bổ trợ kiến thức khác"

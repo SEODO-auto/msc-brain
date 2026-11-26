@@ -1,0 +1,97 @@
+STT,Task công việc,Tiêu chuẩn,Mức độ ưu tiên,Tình trạng,Cách xử lý,Người xử lý,Tình trạng xử lý,Ghi chú (nếu có)
+1,Tạo XML Sitemap,"1. Yêu cầu cơ bản: Website phải có file sitemap dạng XML tại đường dẫn cố định https://domain/sitemap.xml.
+2. Khai báo: Phải thông báo vị trí file sitemap.xml cho Google thông qua Google Search Console (GSC).
+3. Chất lượng: Sitemap phải được tự động cập nhật khi có trang mới được tạo ra.
+4. Độ sạch: Tuyệt đối không được chứa các URL bị lỗi (như 301, 302, 404,...).
+5. Ưu tiên: Cần đánh trọng số ưu tiên (priority) cho các URL:
+    ◦ Trang chủ: 1.
+    ◦ Các Landing SEO quan trọng: 0.9.
+    ◦ Danh mục chính: 0.8.
+    ◦ Bài viết: 0.7 - 0.5.
+    ◦ Các URL còn lại: 0.4",Quan trọng,,,,,
+2,Robots.txt,"• Yêu cầu cơ bản: Phải có file robots.txt tại đường dẫn https://domain.com/robots.txt.
+• Khai báo Sitemap: File Robots.txt cần chứa dòng giới thiệu sitemap.xml với cấu trúc: sitemap: https://domain.com/sitemap.xml.
+• Mục đích chặn: Cấu hình chặn bot các công cụ tìm kiếm quét qua những thư mục/đường dẫn không nên lập chỉ mục (như trang admin, đăng nhập, tài khoản quản trị,trang tìm kiếm nội bộ) để tăng tính bảo mật.
+• Website Thương mại điện tử (Ecom): Robot nên chặn các trang liên quan đến thanh toán (Giỏ hàng, Checkout, Cảm ơn, Admin).
+• Lưu ý quan trọng: Không được chặn Google đọc các file CSS và JAVA, nếu không Google sẽ không hiểu được giao diện website",Quan trọng,,,,,
+3,Breadcrumb,"• Yêu cầu: Đường dẫn điều hướng phải rõ ràng, tuân thủ đúng cấp bậc:
+
+    ◦ Danh mục cấp 2: Trang chủ > Danh mục cấp 1 > Danh mục cấp 2.
+    ◦ Sản phẩm/Danh mục cấp 3: Trang chủ > Danh mục cấp 1 > Danh mục cấp 2 > Danh mục cấp 3 > Sản phẩm.
+    ◦ Blog: Trang chủ > Danh mục blog cấp 1 > Danh mục blog cấp 2",Quan trọng,,,,,
+4,Link out,"• Yêu cầu: Các liên kết trỏ ra ngoài website bắt buộc phải sử dụng thuộc tính nofollow (áp dụng cho từng link, không dùng chế độ mặc định).
+• Độ sạch: Không có link out ra các website kém chất lượng hoặc link bị lỗi (404, 301,..)",Quan trọng,,,,,
+5,Kiểm tra The Open Graph,"• Yêu cầu: Khi bài viết được chia sẻ lên các mạng xã hội (Facebook, Zalo,...) phải đảm bảo hiển thị đúng và đầy đủ: Ảnh đại diện, Tiêu đề bài viết, Mô tả. Cần cài đặt những thuộc tính này tối thiểu cho những trang quan trọng",Trung bình,,,,,
+6,Cài Rich Snippet,Bắt buộc có schema theo tiêu chuẩn EEAT,Trung bình,,,,,
+7,Thẻ Language,"• Yêu cầu: Khai báo ngôn ngữ chính xác: meta language là vi cho phiên bản tiếng Việt.
+• Đa ngôn ngữ: Đối với website đa ngôn ngữ cần khai báo các phiên bản ngôn ngữ khác nhau",Quan trọng,,,,,
+8,Có favicon,"• Yêu cầu: Biểu tượng trang web (favicon) phải là hình vuông và có kích thước là bội số của 48px (ví dụ: 48x48px, 96x96px).
+• Vị trí: URL của biểu tượng phải cố định và không được chặn BOT Google thu thập (robot.txt)",Quan trọng,,,,,
+9,"Không trùng lặp H1, H2, thẻ Meta","• Yêu cầu: Đảm bảo H1, H2 và Title giữa các trang là duy nhất, không được trùng lặp",Trung bình,,,,,
+10,Non WWW và WWW,• Yêu cầu: Website có hai phiên bản giao thức là non-www và www. Bắt buộc phải điều hướng 301 (chuyển hướng vĩnh viễn) về duy nhất một phiên bản và tuyệt đối không để tồn tại cả hai phiên bản cùng lúc,Trung bình,,,,,
+11,Link 404,• Yêu cầu: Không được phép xuất hiện bất kỳ liên kết hỏng (lỗi 404) nào trên website,Quan trọng,,,,,
+12,SSL,• Yêu cầu: Đảm bảo website được cài đặt chứng chỉ bảo mật SSL để chạy trên giao thức HTTPS,Quan trọng,,,,,
+13,"301, 302 redirect, Redirect Chain","Quản lý chuyển hướng để đảm bảo không mất tín hiệu SEO.
+• ƯU TIÊN 1 (Tránh tuyệt đối): Không xuất hiện tình trạng link 302 (chuyển hướng tạm thời) và Redirect Chain (chuỗi chuyển hướng dài) trên website.
+• ƯU TIÊN 2 (Hạn chế): Không xuất hiện link 301 (chuyển hướng vĩnh viễn) một cách không cần thiết",Trung bình,,,,,
+14,Canonical,"Thẻ này dùng để chỉ định đâu là phiên bản ""chính thức"" của nội dung, giúp tránh vấn đề trùng lặp nội dung.
+
+• Yêu cầu: Tất cả các URL đều phải có thẻ canonical.
+• Cách đặt:
+    ◦ Canonical về chính nó (đối với nội dung độc lập).
+    ◦ Canonical về trang gốc (đối với phân trang, sản phẩm trùng lặp,...).",Trung bình,,,,,
+15,Cấu trúc đường dẫn,"URL cần phải sạch, ngắn gọn và phản ánh đúng cấp bậc nội dung.
+
+• Danh mục: Domain/danh-muc/.
+• Sản phẩm: Domain/danh-muc-cap-1/san-pham/ (trường hợp không làm được như vậy thì Domain/san-pham)
+• Blog: Domain/blog/.
+• Thẻ tag: Domain/tag/tu-khoa/",Quan trọng,,,,,
+16,Trang 404 tuỳ chỉnh,"Yêu cầu: Trang báo lỗi 404 phải trả về mã trạng thái HTTP 404 chuẩn.
+
+• Trải nghiệm người dùng: Trang 404 cần cung cấp các liên kết quan trọng (như trang chủ, danh mục, thanh tìm kiếm) để giúp người dùng quay lại và không thoát khỏi website",Quan trọng,,,,,
+17,Meta Tags,"• Yêu cầu: Mọi trang trong website luôn luôn phải được tối ưu đầy đủ về Meta Tags (Title, Description).
+• Nội dung: Title và Meta Description phải đúng với nội dung của trang.
+• Độ dài chuẩn:
+    ◦ Meta Title: 50-60 ký tự.
+    ◦ Meta Description: 110-140 ký tự",Trung bình,,,,,
+19,Click Depth,"• Yêu cầu: Đảm bảo cấu trúc liên kết nội bộ hợp lý, không có trang nào có độ sâu click lớn hơn 4 (tức là tất cả các trang quan trọng nên dễ dàng truy cập)",Trung bình,,,,,
+20,Phân trang,"Quản lý các chuỗi trang (ví dụ: danh mục sản phẩm Trang 1, Trang 2,...) để tránh trùng lặp nội dung.
+
+• Ưu tiên 1 (Tốt nhất): Chọn cách load thêm trên trang chính, không sử dụng phân trang truyền thống.
+• Ưu tiên 2: Nếu sử dụng phân trang, chuyển qua đường dẫn dạng ?page=.
+• Ưu tiên 3: Phân trang bình thường (/page1/
+
+- Lưu ý với ưu tiên 3: URL được phân trang phải có thẻ rel=”next” và rel=”prev”
+- Lưu ý với ưu tiên 2,3: Cần đảm bảo toàn bộ phân trang đã canonical về link gốc
+",Quan trọng,,,,,
+21,Hiển thị ngoài Google,"• Kiểm tra: Thường xuyên kiểm tra để đảm bảo trang web hiển thị đầy đủ trên Google (Title, mô tả, hình ảnh).
+• Lưu ý: Đảm bảo không xuất hiện các ""trang rác"" (trang không cần thiết) trong kết quả tìm kiếm",Trung bình,,,,,
+22,Tốc độ load của website,"Tốc độ là yếu tố xếp hạng quan trọng, cần đạt chuẩn Google Core Web Vitals.
+
+• Thời gian tải: Tốc độ tải trang phải <= 3 giây.
+• Điểm PageSpeed Insights:
+    ◦ Máy tính (Desktop) tối thiểu đạt 90/100 điểm.
+    ◦ Điện thoại (Mobile) tối thiểu đạt 70/100 điểm",Quan trọng,,,,,
+23,Chỉnh sửa lỗi web từ GSC,• Yêu cầu: Thường xuyên theo dõi và khắc phục ngay lập tức các lỗi kỹ thuật mà Google thông báo về website trong Google Search Console,Trung bình,,,,,
+24,Thân thiện di động,"Website phải hiển thị hoàn hảo trên thiết bị di động.
+
+• Tương tác: Đảm bảo tất cả các phần tử đều có kích thước phù hợp và dễ dàng nhấp chuột.
+• Hiển thị: Hình ảnh không bị vỡ, mờ và có kích thước phù hợp với mobile. Nội dung (text, bảng,...) hiển thị dễ đọc, không bị lỗi",Trung bình,,,,,
+25,Tạo bình luận,"
+
+• Yêu cầu: Hệ thống bình luận cần yêu cầu người dùng đăng nhập để bình luận.
+• Cài đặt: Bắt buộc có cho product và post, nên có cho page
+• Chống spam: Phải bật chế độ duyệt bình luận để đảm bảo không bị spam",Trung bình,,,,,
+26,Noindex & Nofollow,"Sử dụng các thẻ meta robot để kiểm soát việc lập chỉ mục.
+• Noindex: Dùng thẻ noindex để chặn lập chỉ mục các trang không cần thiết (trang admin, trang đăng nhập, trang rác).
+• Kiểm tra: Cần kiểm tra và xác nhận rằng không có thẻ noindex và nofollow không mong muốn trên các trang quan trọng
+
+=> Sử dụng Site:domain",Trung bình,,,,,
+27,Sematic Html,"Các thẻ Html nói lên mục đích của nó:
+
+<main>: Thẻ này bao bọc nội dung chính của trang. Nó giúp bot bỏ qua các nội dung lặp lại như thanh điều hướng và chân trang.
+<nav>: Đánh dấu rõ ràng khu vực chứa liên kết điều hướng.
+<article>: Hoàn hảo để bao bọc các nội dung độc lập như một bài đăng blog, một bài báo, hoặc một sản phẩm.
+<a>: Thẻ liên kết. Văn bản bên trong thẻ (anchor text) cung cấp ngữ cảnh cực kỳ quan trọng cho bot về trang mà bạn đang liên kết đến.
+<adside>: Thẻ vùng sidebar
+",Quan trọng,,,,,
