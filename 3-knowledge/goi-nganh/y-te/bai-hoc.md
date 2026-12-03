@@ -27,5 +27,3 @@
 Chỉ thêm dòng qua Đề xuất & duyệt. Chưa có dòng nào.
 
 <!-- Nạp 26/11/2026 từ goi-nganh.md -->
-
-Dòng thử 55
