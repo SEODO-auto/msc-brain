@@ -1,8 +1,7 @@
-# Số tổng mỗi tháng
+# Số tổng mỗi tháng (không có số tiền)
 
-Ngày 1 hằng tháng bot chụp số tổng tháng trước qua MCP vào đây. Không ghi số tiền.
+Sinh lại 2026-12-04. Lead và hợp đồng tính theo CRM; lead nền tảng quảng cáo chỉ để so.
 
-| Tháng | Phiên website | Lượt nhấp Google | Lead (CRM) | Lịch hẹn | Tin nhắn fanpage |
-|---|---|---|---|---|---|
-
-Chưa có số: chưa nối nguồn.
+| Tháng | Traffic mscclinic.vn | Click tìm kiếm | Lead (CRM) | Lead nền tảng QC báo | Lịch hẹn (CRM) | Deal mở | Hợp đồng ký |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12 | — | — | — | — | — | — | — |
