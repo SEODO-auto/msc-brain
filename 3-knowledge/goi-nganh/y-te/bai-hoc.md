@@ -1,3 +1,5 @@
+# Bài học (tệp «bai-hoc», bản 2)
+
 # Bài học ngành
 
 > Trích từ [goi-nganh.md](goi-nganh.md) (bản nền 26/11/2026, căn cứ [nghien-cuu-2026-11.md](nghien-cuu-2026-11.md)). Lệch luật riêng MSC ở La bàn thì theo La bàn.
@@ -27,3 +29,4 @@
 Chỉ thêm dòng qua Đề xuất & duyệt. Chưa có dòng nào.
 
 <!-- Nạp 26/11/2026 từ goi-nganh.md -->
+Dòng thử 54
